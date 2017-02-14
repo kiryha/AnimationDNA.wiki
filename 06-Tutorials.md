@@ -625,6 +625,9 @@ nuke.tprint('<<  HELLO {}!  >>'.format('WORLD'))
 ```
 
 ## Arnold rendering techniques
+#### Arnold linear workflow for Maya 2016 ext 2 (2016.5)
+Turn on color management in Maya settings, set all to 1.0 in Gamma Correction section of Arnold render setting.
+
 #### Setup per object attributes
 We can use [tokens](https://support.solidangle.com/display/AFMUG/Tokens) to set individual values for the same attribute on different objects. Tokens in general can be useful if you want to get some information from the shape of objects during rendering process, e.g. set individual texture placement attributes with the same place2dTexure node, set unique color for each object etc. 
 
