@@ -35,36 +35,3 @@ See how to [create FX scene](02-Codex-DNA#creation-of-common-fx-scenes)
 
 # Projects specifications
 In this section located information specific for particular projects.
-## The dragon spell
-![](https://lh3.googleusercontent.com/-wuigHU_vv84/V5d10Ai3BXI/AAAAAAAAFxw/pkJLPV7px6oPsBfSt-AQ104a2EMr12tkQCCo/s2048/bannerDNA_KZM_01.jpg)
-### Folder structure
-Create network drive **`P`** and locate **`TANNER`** folder there so `<rootProject> = P:/TANNER/`  
-Set Maya project to `<root3D> = P:/TANNER/PROD/3D/`  
-
-![](https://lh3.googleusercontent.com/-wP8I4iwB3ig/V5d5X6sC0tI/AAAAAAAAFx8/-VPrt-eidc8T14V2pZJ9XoHiwAgd5Ei4QCCo/s2048/projectSetup_02.gif)
-
-### Integration to studio pipeline
-Blank folder structure: `P:\TANNER\PREP\MANAGE\TOOLS\FOLDERS_BLANK\TANNER.rar`  
-Extract archive content (TANNER folder) to drive P:/
-
-[Wrapper](02-codex-dna#running-maya-and-nuke-with-wrappers) for Maya: `P:\TANNER\PREP\MANAGE\TOOLS\WRAPPER\wrapperMaya.rar`  
-Extract archive content to `P:\TANNER\PROD\3D\scripts` and run **runMaya.bat**
-
-### Required software and plugins
-3D [branch](02-Codex-DNA#structure-of-film-and-production):
-- Maya 2015 Extension 1 Service Pack 5
-
-Animation [phase](02-Codex-DNA#structure-of-film-and-production):  
-- Animation Manager script  
-Script location `P:\TANNER\PREP\MANAGE\TOOLS\ANM\animManagerOut.py` 
-- Studio library plugin for Maya  
-Script location `P:\TANNER\PREP\MANAGE\TOOLS\ANM\Picker_2015_64\`
-- Picker  
-Script location `P:\TANNER\PREP\MANAGE\TOOLS\ANM\studiolibrary\`
-
-### Data exchange for FX branch
-In addition to main [Maya FX scene](02-Codex-DNA#creation-of-common-fx-scenes) for each FX in each shot there could be more data types to transfer (open VDB and alembic caches, renders etc). You can find instructions for each data type in [Common FX workflow](02-Codex-DNA#common-fx-workflow) section.
-
-The full list of FX in "The Dragon spell" project: `P:\TANNER\PREP\MANAGE\LISTS\ListVFX.xls `
-
-Breaf with artwork for each FX located in **FX task** of corresponding shot in [FTrack](02-Codex-DNA#management-with-ftrack)
