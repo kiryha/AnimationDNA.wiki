@@ -961,7 +961,9 @@ Name for Maya scenes with FX:
 
 Version of FX file, cleaned up from unnecessary for the rendering process data, has to be published with [FX Manager](03-tools#fx-manager).  
 
-Paths for cashing simulation data.  
+Paths for cashing simulation data. 
+**NOTE: Need to change ABC path to alembic/SHOTS+ASSETS/ ASS/SHOTS+ASSETS and VDB/SHOTS+ASSETS**
+ 
 Location of ABC output:  
 **`<rootProject>/PROD/3D/cache/alembic/FX/SHOTS/<codeRSS>/<codeFX>/`**  
 ABC Name:  
