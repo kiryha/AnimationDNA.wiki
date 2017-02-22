@@ -78,7 +78,18 @@ In Mantra:
 Random scale: fit01(src value, result min, result max): `fit01(rand($PT), 1, 10)`
 
 ## VEX
-Multiply distribution (make small smaller, big bigger): `value = pow(value, 8.0);`
-
+##### Multiply distribution (make small smaller, big bigger): `value = pow(value, 8.0);`
+##### Create geometry from points array
+```c
+float searchRadius = ch('searchRadius');
+int nearpnts[] = nearpoints(0, @P, searchRadius);
+foreach (int pnt;  nearpnts){
+    if(pnt != @ptnum){
+        int line = addprim(0, 'polyline');
+        addvertex(0, line, @ptnum);
+        addvertex(0, line, pnt );
+        }
+    } 
+```
 ## Glossary
 Advection — movement of fields (e.g dencity or tempreture) along velocity vectors
