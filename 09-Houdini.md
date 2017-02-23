@@ -23,9 +23,11 @@ Further folder division should replicate [Maya structuring](02-Codex-DNA#structu
 - Set **bypass** flag: `Q` + `LMB` click  
 - Set **template** flag: `W` + `LMB` click  
 - **Reoder** inputs: `Shift` + `R`  
-- Add ***dot*: `Alt` + `LMB` click . 
+- Add **dot**: `Alt` + `LMB` click . 
 - **Pin** the wire: `Alt` + `LMB` click  
-- **Cut** the wire: `Y` + `LMB` drag
+- **Cut** the wire: `Y` + `LMB` drag  
+- **Set** quickmark 1: `Ctr` + `1`  
+- **Go to** quickmark 1: `1`
 
 
 
