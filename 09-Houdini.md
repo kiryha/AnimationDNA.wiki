@@ -18,7 +18,8 @@ Further folder division should replicate [Maya structuring](02-Codex-DNA#structu
 - **Duplicate** node: `Alt` + `LMB` + move . 
 - **Duplicate** node with **upstream** connections: `Alt` + `Shift` + `LMB` + move  
 - **Duplicate** node with **downstream** connections: `Alt` + `Ctrl` + `LMB` + move  
-- Set **display** flag: `R` + `LMB` click   
+- Set **display and render** flag: `R` + `LMB` click   
+- Set **render** flag: `T` + `LMB` click   
 - Set **bypass** flag: `Q` + `LMB` click  
 - Set **template** flag: `W` + `LMB` click  
 - **Reoder** inputs: `Shift` + `R`
