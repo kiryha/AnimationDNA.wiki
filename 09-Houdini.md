@@ -12,6 +12,12 @@ Further folder division should replicate [Maya structuring](02-Codex-DNA#structu
 
 ## Hotkeys
 ### Network view
+- **Align nodes**: press `A`, press LMB, move left(or up)  
+- **Duplicate node**: `Alt` + `LMB` + move . 
+- **Duplicate node with upstream connections**: `Alt` + `Shift` + `LMB` + move  
+- **Duplicate node with downstream connections**: `Ctr` + `Shift` + `LMB` + move
+
+
 
 ## Environment setup
 `$JOB` - root for Houdini project.  
