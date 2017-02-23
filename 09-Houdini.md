@@ -10,7 +10,6 @@ Further folder division should replicate [Maya structuring](02-Codex-DNA#structu
 # Houdini quick tips:  
 [Environment](#environment-setup)  | [ATTR](#attributes-and-parameters) | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
 
-# Houdini drafts
 ## Environment setup
 `$JOB` - root for Houdini project.  
 `$HIP` - path where Houdini scene is.
