@@ -8,7 +8,7 @@ Textures:  `<rootProject>/PROD/3D/sourceimages`
 Further folder division should replicate [Maya structuring](02-Codex-DNA#structuring) consistently. 
 
 # Houdini quick tips:  
-[Hotkeys](#hotkeysp)  | [Environment](#environment-setup)  | [ATTR](#attributes-and-parameters) | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
+[Hotkeys 16](#hotkeysp)  | [Environment](#environment-setup)  | [ATTR](#attributes-and-parameters) | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
 
 ## Hotkeys
 ### Network view
@@ -27,7 +27,8 @@ Further folder division should replicate [Maya structuring](02-Codex-DNA#structu
 - **Pin** the wire: `Alt` + `LMB` click  
 - **Cut** the wire: `Y` + `LMB` drag  
 - **Set** quickmark 1: `Ctr` + `1`  
-- **Go to** quickmark 1: `1`
+- **Go to** quickmark 1: `1`  
+- **Togle** quickmarks: tilda
 
 
 
