@@ -4,7 +4,8 @@ Houdini project root folder `<rootProject>/PROD/3D`, same as Maya project root.
 Root for hip: `<rootProject>/PROD/3D/scenes/FX`  
 Cashes: `<rootProject>/PROD/3D/cache`. ABC - alembic, GEO - bgeo, VDB - volumes.  
 Houdini assets: `<rootProject>/PROD/3D/hda`  
-Textures:  `<rootProject>/PROD/3D/sourceimages`
+Textures:  `<rootProject>/PROD/3D/sourceimages`  
+Further folder division should replicate [Maya structuring](02-Codex-DNA#structuring) consistently. 
 
 Houdini quick tips:  
 [Environment](#environment-setup)  | [ATTR](#attributes-and-parameters) | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
