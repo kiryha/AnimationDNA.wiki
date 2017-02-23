@@ -7,7 +7,7 @@ Houdini assets: `<rootProject>/PROD/3D/hda`
 Textures:  `<rootProject>/PROD/3D/sourceimages`  
 Further folder division should replicate [Maya structuring](02-Codex-DNA#structuring) consistently. 
 
-Houdini quick tips:  
+# Houdini quick tips:  
 [Environment](#environment-setup)  | [ATTR](#attributes-and-parameters) | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
 
 # Houdini drafts
