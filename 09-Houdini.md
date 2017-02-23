@@ -22,7 +22,10 @@ Further folder division should replicate [Maya structuring](02-Codex-DNA#structu
 - Set **render** flag: `T` + `LMB` click   
 - Set **bypass** flag: `Q` + `LMB` click  
 - Set **template** flag: `W` + `LMB` click  
-- **Reoder** inputs: `Shift` + `R`
+- **Reoder** inputs: `Shift` + `R`  
+- Add ***dot*: `Alt` + `LMB` click . 
+- **Pin** the wire: `Alt` + `LMB` click  
+- **Cut** the wire: `Y` + `LMB` drag
 
 
 
