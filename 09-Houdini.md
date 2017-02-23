@@ -15,7 +15,7 @@ Further folder division should replicate [Maya structuring](02-Codex-DNA#structu
 - **Align nodes**: press `A`, press LMB, move left(or up)  
 - **Duplicate node**: `Alt` + `LMB` + move . 
 - **Duplicate node with upstream connections**: `Alt` + `Shift` + `LMB` + move  
-- **Duplicate node with downstream connections**: `Ctr` + `Shift` + `LMB` + move
+- **Duplicate node with downstream connections**: `Alt` + `Ctrl` + `LMB` + move
 
 
 
