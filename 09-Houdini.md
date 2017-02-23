@@ -1,5 +1,6 @@
 # Integrate Houdini with Animation DNA
-Houdini project root folder `<rootProject>/PROD/3D`, same as Maya project root (<root3D>).  
+### Folder structure
+Houdini project root folder `<rootProject>/PROD/3D`, same as Maya project root.  
 Root for hip: `<rootProject>/PROD/3D/scenes/FX`  
 Cashes: `<rootProject>/PROD/3D/cache`. ABC - alembic, GEO - bgeo, VDB - volumes.  
 Houdini assets: `<rootProject>/PROD/3D/hda`  
