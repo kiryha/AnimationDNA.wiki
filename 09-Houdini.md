@@ -8,7 +8,10 @@ Textures:  `<rootProject>/PROD/3D/sourceimages`
 Further folder division should replicate [Maya structuring](02-Codex-DNA#structuring) consistently. 
 
 # Houdini quick tips:  
-[Environment](#environment-setup)  | [ATTR](#attributes-and-parameters) | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
+[Hotkeys](#hotkeysp)  | [Environment](#environment-setup)  | [ATTR](#attributes-and-parameters) | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
+
+## Hotkeys
+### Network view
 
 ## Environment setup
 `$JOB` - root for Houdini project.  
