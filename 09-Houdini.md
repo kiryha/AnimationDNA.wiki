@@ -12,12 +12,16 @@ Further folder division should replicate [Maya structuring](02-Codex-DNA#structu
 
 ## Hotkeys
 ### Network view
-- **Align nodes**: press `A`, press LMB, move left(or up)  
-- **Move node with upstream connections**: `Shift` + `LMB` + move  
-- **Move node with downstream connections**: `Ctrl` + `LMB` + move
-- **Duplicate node**: `Alt` + `LMB` + move . 
-- **Duplicate node with upstream connections**: `Alt` + `Shift` + `LMB` + move  
-- **Duplicate node with downstream connections**: `Alt` + `Ctrl` + `LMB` + move
+- **Align** nodes: press `A`, press LMB, move left(or up)  
+- **Move** node with **upstream** connections: `Shift` + `LMB` + move  
+- **Move** node with **downstream** connections: `Ctrl` + `LMB` + move
+- **Duplicate** node: `Alt` + `LMB` + move . 
+- **Duplicate** node with **upstream** connections: `Alt` + `Shift` + `LMB` + move  
+- **Duplicate** node with **downstream** connections: `Alt` + `Ctrl` + `LMB` + move  
+- Set **display** flag: `R` + `LMB` click   
+- Set **bypass** flag: `Q` + `LMB` click  
+- Set **template** flag: `W` + `LMB` click  
+- **Reoder** inputs: `Shift` + `R`
 
 
 
