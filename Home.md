@@ -7,7 +7,7 @@ In other words, **Animation DNA is out of the box VFX pipeline** for animation s
 ##### Database versions
 The **core** of Animation DNA is a **database** — it contains all information you need to create and manage film production. There are two types of database could be used with Animation DNA:
 - simple text file in [JSON](http://www.jsoneditoronline.org/) format 
-- complex project management system [FTrack](https://www.ftrack.com/). 
+- advanced project management system [FTrack](https://www.ftrack.com/). 
 
 This is **free public version** of Animation DNA and it works on **JSON database**!  
 FTrack is more usable for a bigger projects, can operate more quantity of logical data pieces and store more information about production actions. Documentation is relevant for both types of database.
