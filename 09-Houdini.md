@@ -1,4 +1,5 @@
 # Integrate Houdini with Animation DNA
+|  [Folders](folder-structure)  | [Environment](#environment-setup)  |
 ### Folder structure
 Houdini project root folder `<rootProject>/PROD/3D`, same as Maya project root.  
 Root for hip: `<rootProject>/PROD/3D/scenes/FX`  
@@ -8,7 +9,7 @@ Textures:  `<rootProject>/PROD/3D/sourceimages`
 Further folder division should replicate [Maya structuring](02-Codex-DNA#structuring) consistently. 
 
 # Houdini quick tips:  
-[Hotkeys 16](#hotkeysp)  | [Environment](#environment-setup)  | [ATTR](#attributes-and-parameters) | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
+[Hotkeys 16](#hotkeysp)  | [ATTR](#attributes-and-parameters) | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
 
 ## Hotkeys
 ### Network view
