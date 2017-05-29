@@ -11,7 +11,7 @@ Further folder division should replicate [Maya structuring](02-Codex-DNA#structu
 ## Environment setup
 `$JOB` - root for Houdini project.  
 `$HIP` - path where Houdini scene is.  
-`HOME` - Houdini settings
+`HOME` - Houdini settings for user
 
 # Houdini quick tips:  
 [Hotkeys 16](#hotkeysp)  | [ATTR](#attributes-and-parameters) | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
