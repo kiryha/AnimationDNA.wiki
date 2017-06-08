@@ -711,7 +711,10 @@ List of shots by placement:
 
 ## Project setup
 ### Houdini variables
-hconfig.exe -a
+Environment variables allow to setup variables and values in Houdini. List all available variables: `hconfig.exe -a`.  
+Variables which works with paths divided into 2 types:  
+- Location (HIP, JOB, etc)
+- Path (HOUDINI_SCRIPT_PATH, etc)
 
 `$JOB` - root for Houdini project.  
 `$HIP` - path where Houdini scene is.  
