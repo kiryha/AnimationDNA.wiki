@@ -711,6 +711,8 @@ List of shots by placement:
 
 ## Project setup
 ### Houdini variables
+hconfig.exe -a
+
 `$JOB` - root for Houdini project.  
 `$HIP` - path where Houdini scene is.  
 `HOME` - Houdini settings for user
