@@ -707,7 +707,13 @@ List of shots by placement:
 * Do not cut joints
 
 # Houdini  
-[Hotkeys 16](#hotkeysp)  | [ATTR](#attributes-and-parameters) | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
+[Project](#project-setup)  |  [Hotkeys 16](#hotkeysp)  | [ATTR](#attributes-and-parameters) | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
+
+## Project setup
+### Houdini variables
+`$JOB` - root for Houdini project.  
+`$HIP` - path where Houdini scene is.  
+`HOME` - Houdini settings for user
 
 ## Hotkeys
 ### Network view
