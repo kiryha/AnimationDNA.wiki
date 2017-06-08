@@ -15,7 +15,7 @@
   - [PyNuke](06-Tutorials#python-for-nuke)
   - [Arnold](06-Tutorials#arnold-rendering-techniques)
   - [Cinematography](06-Tutorials#cinematography)
-  - [Houdini drafts](09-Houdini#houdini-drafts)
+  - [Houdini](06-Tutorials#houdini)
 * [Glossary](04-Glossary)
   - [Terms](04-Glossary#terms)
   - [Codes](04-Glossary#codes)
