@@ -749,7 +749,20 @@ Variables which works with paths divided into 2 types:
 
 
 ## SOP
-### Randomize
+Surface operation context
+
+#### Randomize copies with VEX
+After `Copy to Points` node create: `Assemble` (Create packed geo = 1), `Point Wrangle`, `Unpack`. Code in wrangle:
+
+```c
+for(int i=0; i<npoints(0); i++){
+    vector scale = {1,1,1} * fit01(rand(i+ch("seed")), ch('min'), ch('max'));
+    
+    matrix3 m = ident();
+    scale(m,scale);
+    setprimintrinsic(0,'transform',i,m);    
+}
+```
 
 ## Dynamic
 
