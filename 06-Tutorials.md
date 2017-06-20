@@ -743,7 +743,10 @@ New features of H16
 - **Go to** quickmark 1: `1`  
 - **Togle** quickmarks: tilda
 ### SOP changes
-`Point SOP` and `Vertex SOP` becomes `Attribute Expression` 
+- `Point` SOP and `Vertex` SOP becomes an `Attribute Expression` 
+- `Copy` SOP becomes a `Copy Stamp` 
+- `Group` SOP replaced with new ones
+- `Extrude` becomes `Extrude OLD`
 
 ## Attributes and parameters
 [Attributes](http://www.sidefx.com/docs/houdini/model/attributes)  
