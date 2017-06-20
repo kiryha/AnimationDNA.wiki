@@ -707,7 +707,7 @@ List of shots by placement:
 * Do not cut joints
 
 # Houdini  
-[Project](#project-setup)  |  [Hotkeys 16](#hotkeysp)  | [ATTR](#attributes-and-parameters) |  [SOP](#sop)  | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
+[Project](#project-setup)  |  [16](#houdini-16)  | [ATTR](#attributes-and-parameters) |  [SOP](#sop)  | [Dynamic](#dynamic) | [Rendering](#rendering) | [Expressions](#expressions) |  [VEX](#vex) | [Glossary](#glossary)
 
 ## Project setup
 ### Houdini variables
@@ -721,8 +721,10 @@ Variables which works with paths divided into 2 types:
 `$HIP` - path where Houdini scene is.  
 `HOME` - Houdini settings for user
 
-## Hotkeys
-### Network view
+## Houdini 16
+New features of H16
+
+### Hotkeys: Network view
 - **Align** nodes: press `A`, press LMB, move left(or up)  
 - **Move** node with **upstream** connections: `Shift` + `LMB` + move  
 - **Move** node with **downstream** connections: `Ctrl` + `LMB` + move
@@ -740,6 +742,8 @@ Variables which works with paths divided into 2 types:
 - **Set** quickmark 1: `Ctr` + `1`  
 - **Go to** quickmark 1: `1`  
 - **Togle** quickmarks: tilda
+### SOP changes
+`Point SOP` and `Vertex SOP` becomes `Attribute Expression` 
 
 ## Attributes and parameters
 [Attributes](http://www.sidefx.com/docs/houdini/model/attributes)  
