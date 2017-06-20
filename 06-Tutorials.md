@@ -713,6 +713,7 @@ List of shots by placement:
 ### Houdini variables
 Environment variables allow to setup variables and values in Houdini.  
 List all available variables: `hconfig.exe -a`  
+Check variable value in Houdini: in Texport window run `echo <$VAR_NAME>`  
 Variables which works with paths divided into 2 types:  
 - Location (HIP, JOB, etc)
 - Path (HOUDINI_SCRIPT_PATH, etc)
