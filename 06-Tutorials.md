@@ -776,8 +776,7 @@ for(int i=0; i<npoints(0); i++){
 After `Scatter` before `Copy to Points` nodes add `Attribute VOP`. In `Attribute VOP`:  
 - **Scale**: geometryvopglobal1.ptnum > random > fit > bindExport (pscale)
 - **Rotate**: geometryvopglobal1.ptnum >  random > fit > degtorad > rotate > matxtoquat > bindExport (orient)  
-[![](https://goo.gl/gfX8yz)](https://goo.gl/gfX8yz)][![](https://lh3.googleusercontent.com/qE5TSZRRvOkh5cNh0FRxN5J2Qz5bSUEoWRq9p_jhttPoE8A2bamkiJyZI4MG6PTx4zvbo-u79dc6WXj8pYp3O7-q5iMRwLwS4PuKlzL6Vy-jZc-JmAVKDuWF_vK3tmlV0pgwbvjBQRfYVAs5vex7LbGsoCLtz7hL_iNupl8DmFf8sqlHdKcB5HlgM-C1KSNclwrw9yCzmcJKxdxksxp6Ux56J_pc7cF65p5pgNfqXr60l3fnc_Wy7CX-CSDu7fYPFeLoVyYpnB0g6Nh3o2I-5PRLjwCVxPPCTQpdl5fISTcO-F1A2cdIShUYCiBv8kk0j0jtkpfj9dRSnsdo_VkHgbzi_3s7B7RPqTOn4-DhLjMICumhSwUIEomXxPteA3ZpDEVdTa5T-nyTOoHCSurtogehoh1VqZU3OgCec_xmKZe_XX5cMAanU6BTC1MDDEVIZq_qG39bLkkyovv9t47bTyc7d4wsnhJUR_4ZI0Po8qmxaPzCg0v-prng2fq4gR2KeN6MIrEFyyq3FlEcpX-7yQbKo60rVG4REPNBonhXQmWKmgDx7KGL0zk5UYqPXQQ3iwJ2gwEOFUvA0pe2MN93cNtRkNcobtpZGDFe4522CcXdPqz0Dj3F=w3194-h1056-no?.gif)
-
+[![](https://goo.gl/gfX8yz)](https://goo.gl/gfX8yz)[![](goo.gl/12qsfY)](goo.gl/12qsfY)
 ## Dynamic
 
 
