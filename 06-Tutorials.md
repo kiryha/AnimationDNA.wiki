@@ -772,6 +772,11 @@ for(int i=0; i<npoints(0); i++){
 }
 ```
 
+#### Randomize copies with VOP
+After `Scatter` before `Copy to Points` nodes add `Attribute VOP`. In `Attribute VOP`:  
+- Scale: geometryvopglobal1.ptnum > random > fit > bind export (pscale)
+- Rotate: geometryvopglobal1.ptnum >  random > fit > degtorad > rotate > matxtoquat > bind export (orient)
+
 ## Dynamic
 
 
