@@ -776,7 +776,7 @@ for(int i=0; i<npoints(0); i++){
 After `Scatter` before `Copy to Points` nodes add `Attribute VOP`. In `Attribute VOP`:  
 - **Scale**: geometryvopglobal1.ptnum > random > fit > bindExport (pscale)
 - **Rotate**: geometryvopglobal1.ptnum >  random > fit > degtorad > rotate > matxtoquat > bindExport (orient)  
-[![](https://goo.gl/gfX8yz)](https://goo.gl/gfX8yz)[![](goo.gl/12qsfY)](goo.gl/12qsfY)
+[![](https://goo.gl/gfX8yz)](https://goo.gl/gfX8yz)[![](https://goo.gl/12qsfY)](https://goo.gl/12qsfY)
 ## Dynamic
 
 
