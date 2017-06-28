@@ -14,7 +14,7 @@ Coding could be hard only at the beginning, but the more you will practice the e
 **A)** [Theory](#programming-theory)  
   [Intro](#introduction-to-artistic-developing )  |  [PyMel basics](#developing-foundation)  |  [Developing example](#step-by-step-example)  |  [Art of good code](#art-of-good-code)  
 **B)** [Practice](#programming-practice)  
-  [General](#general)  |  [Attributes](#attributes)  |  [Objects](#objects)  |  [Files](#files)  |  [Lists](#lists)  |  [Strings](#string-formatting)  |  [Rendering](#rendering)  |  [Interfaces](#interfaces)  |  [FTrack](#ftrack-examples)
+  [General](#general)  |  [Attributes](#attributes)  |  [Objects](#objects)  |  [Files](#files)  |  [Lists](#lists)  |  [Strings](#string-formatting)  |  [Rendering](#rendering)  |  [Interfaces](#interfaces)  |  [FTrack](#ftrack-examples)  |  [ShotGun](#shotgun-examples)
 
 ### Programming theory
 [Intro](#introduction-to-artistic-developing )  |  [PyMel basics](#developing-foundation)  |  [Developing example](#step-by-step-example)  |  [Art of good code](#art-of-good-code)
@@ -595,6 +595,16 @@ import ftrack
 shotData = ftrack.getShotFromPath([<codeProject>,<codePart>,<codeSequence>,<codeShot>]) 
 shotData.setMeta( <key>, <value> )
 ```
+
+#### Shotgun examples
+
+##### Import Shotgun API
+```python
+import os
+os.environ['PYTHONPATH'] = 'C:/ShotGun_API'
+import shotgun_api3
+```
+
 ## Python for Nuke
 Import python nuke module:
 ```python
