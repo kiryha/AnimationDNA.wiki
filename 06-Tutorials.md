@@ -632,6 +632,11 @@ shot = sg.find('Shot', [['code', 'is', 'SHOT_010']])
 dataShot = {'project':project, 'sg_sequence': sequence, 'code':'SHOT_010' }
 addShot = sg.create('Shot', dataShot) # Create a shot
 ```
+##### Get asset list
+```python
+getAssets = sg.find( "Asset", filters = [( 'project.Project.name', 'is', 'FUTURAMA' )], fields = [ 'code' ])
+getAssetNames = sorted([asset.get('code', "(no name)") for asset in getAssets])
+```
 
 
 ## Python for Nuke
