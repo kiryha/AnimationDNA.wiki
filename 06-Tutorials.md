@@ -605,6 +605,27 @@ os.environ['PYTHONPATH'] = 'C:/ShotGun_API'
 import shotgun_api3
 ```
 
+##### Create Shotgun API instance, script-based Authentication
+```python
+SERVER_PATH = "https://dna.shotgunstudio.com"
+SCRIPT_NAME = 'dna'
+SCRIPT_KEY = '06300256ffc46ac346d47ab9942c218b291939b0f131276d1d13c3fd554ec000'
+
+sg = shotgun_api3.Shotgun(SERVER_PATH, SCRIPT_NAME, SCRIPT_KEY) 
+```
+
+##### Create Shotgun API instance, user-based Authentication
+```python
+sg = shotgun_api3.Shotgun("https://dna.shotgunstudio.com", login="kiryha", password="password")
+```
+
+##### Property and method names available on the sg connection object
+```python
+import pprint
+pprint.pprint([symbol for symbol in sorted(dir(sg)) if not symbol.startswith('_')])
+```
+
+
 ## Python for Nuke
 Import python nuke module:
 ```python
