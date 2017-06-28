@@ -619,8 +619,9 @@ sg = shotgun_api3.Shotgun(SERVER_PATH, SCRIPT_NAME, SCRIPT_KEY)
 sg = shotgun_api3.Shotgun("https://xxx.com", login="xxx", password="xxx")
 ```
 
-##### Get RSS data
+##### Get project data
 ```python
+allProjects = sg.find("Project",filters=[],fields=['name'])
 project = sg.find('Project', [['name', 'is', 'FUTURAMA']] ) 
 episode = sg.find('Episode', [['code', 'is', 'REEL_01']] )
 sequence = sg.find('Sequence', [['code', 'is', '010']] )
