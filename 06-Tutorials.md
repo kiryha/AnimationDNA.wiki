@@ -643,6 +643,12 @@ getAssetNames = sorted([asset.get('code', "(no name)") for asset in getAssets])
 asset = sg.find("Asset", [["project", "is", project], ["code", "is", 'BENDER']])
 ```
 
+##### Get shot links
+```python
+filters = [['shot','is', {'type':'Shot','id':1169}]]
+fields = ['asset','shot','sg_continuity_note']
+linkedAssets = sg.find('AssetShotConnection',filters, fields)
+```
 
 ## Python for Nuke
 Import python nuke module:
