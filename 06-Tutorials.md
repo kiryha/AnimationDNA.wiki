@@ -634,8 +634,13 @@ addShot = sg.create('Shot', dataShot) # Create a shot
 ```
 ##### Get asset list
 ```python
-getAssets = sg.find( "Asset", filters = [( 'project.Project.name', 'is', 'FUTURAMA' )], fields = [ 'code' ])
+getAssets = sg.find( "Asset", [( 'project.Project.name', 'is', 'FUTURAMA' )], [ 'code' ])
 getAssetNames = sorted([asset.get('code', "(no name)") for asset in getAssets])
+```
+
+##### Get asset by name
+```python
+asset = sg.find("Asset", [["project", "is", project], ["code", "is", 'BENDER']])
 ```
 
 
