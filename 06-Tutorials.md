@@ -605,7 +605,7 @@ os.environ['PYTHONPATH'] = 'C:/ShotGun_API'
 import shotgun_api3
 ```
 
-##### Create Shotgun API instance, script-based Authentication
+##### Create Shotgun API instance, script-based authentication
 ```python
 SERVER_PATH = "https://dna.shotgunstudio.com"
 SCRIPT_NAME = 'dna'
@@ -614,15 +614,23 @@ SCRIPT_KEY = '06300256ffc46ac346d47ab9942c218b291939b0f131276d1d13c3fd554ec000'
 sg = shotgun_api3.Shotgun(SERVER_PATH, SCRIPT_NAME, SCRIPT_KEY) 
 ```
 
-##### Create Shotgun API instance, user-based Authentication
+##### Create Shotgun API instance, user-based authentication
 ```python
-sg = shotgun_api3.Shotgun("https://dna.shotgunstudio.com", login="kiryha", password="password")
+sg = shotgun_api3.Shotgun("https://xxx.com", login="xxx", password="xxx")
 ```
 
-##### Property and method names available on the sg connection object
+##### Get RSS data
 ```python
-import pprint
-pprint.pprint([symbol for symbol in sorted(dir(sg)) if not symbol.startswith('_')])
+project = sg.find_one('Project', [['name', 'is', 'FUTURAMA']] ) 
+episode = sg.find_one('Episode', [['code', 'is', 'REEL_01']] )
+sequence = sg.find_one('Sequence', [['code', 'is', '010']] )
+shot = sg.find_one('Shot', [['code', 'is', 'SHOT_010']]) 
+```
+
+##### Create shot
+```python
+dataShot = {'project':project, 'sg_sequence': sequence, 'code':'SHOT_010' }
+addShot = sg.create('Shot', dataShot) # Create a shot
 ```
 
 
