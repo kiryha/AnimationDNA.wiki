@@ -621,10 +621,10 @@ sg = shotgun_api3.Shotgun("https://xxx.com", login="xxx", password="xxx")
 
 ##### Get RSS data
 ```python
-project = sg.find_one('Project', [['name', 'is', 'FUTURAMA']] ) 
-episode = sg.find_one('Episode', [['code', 'is', 'REEL_01']] )
-sequence = sg.find_one('Sequence', [['code', 'is', '010']] )
-shot = sg.find_one('Shot', [['code', 'is', 'SHOT_010']]) 
+project = sg.find('Project', [['name', 'is', 'FUTURAMA']] ) 
+episode = sg.find('Episode', [['code', 'is', 'REEL_01']] )
+sequence = sg.find('Sequence', [['code', 'is', '010']] )
+shot = sg.find('Shot', [['code', 'is', 'SHOT_010']]) 
 ```
 
 ##### Create shot
