@@ -13,6 +13,8 @@
   - [Quick Start](01-Quick-start)
   - [PyMel](06-Tutorials#programming-with-pymel-for-artists)
   - [PyNuke](06-Tutorials#python-for-nuke)
+  - [Ftrack API](06-Tutorials#ftrack-examples)
+  - [Shotgun API](06-Tutorials#shotgun-examples)
   - [Arnold](06-Tutorials#arnold-rendering-techniques)
   - [Cinematography](06-Tutorials#cinematography)
   - [Houdini](06-Tutorials#houdini)
