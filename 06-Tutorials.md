@@ -781,6 +781,9 @@ Variables which works with paths divided into 2 types:
 ## Houdini 16
 New features of H16
 
+### Hotkeys: Scene view
+- Reset rotate pivot to a viewport center: `Shift` + `Z`
+
 ### Hotkeys: Network view
 - **Align** nodes: press `A`, press LMB, move left(or up)  
 - **Move** node with **upstream** connections: `Shift` + `LMB` + move  
