@@ -824,7 +824,7 @@ New features of H16
 ## SOP
 Surface operation context
 #### Scale PolyWire
-Create `line`, add `UV Texture`, `Attribute Wrangle`, `Poly Wire`.
+Create `line`, add `UV Texture`, `Attribute Wrangle`, `Poly Wire`.  
 Code in wrangle: `f@width = chf('Base_Width') * chramp('Width_Ramp', @uv.x);`  
 Set Poly Wire width to `@width`
 
