@@ -828,7 +828,7 @@ Create `line`, add `UV Texture`, `Attribute Wrangle`, `Poly Wire`.
 Code in wrangle: `f@width = chf('Base_Width') * chramp('Width_Ramp', @uv.x);`  
 Set Poly Wire width to `@width`
 
-[![](https://goo.gl/bEfG51)](https://goo.gl/bEfG51)
+[![](https://lh3.googleusercontent.com/6MFKHiB6EGbRpD6MFB_ISl3MYlRNnEnKHAHc0laOwYdGZmv-w7O6HubESLCclfRgDY7XbeAu6zW67YoMjJxVxYL6ohPWPtJHnQFjwK8We_aMnbDJT-xjHSywmJ1ablEFksCN7PyJVi8XNTU5KKqnr5d77xBPYBOK5nCGI7G_KPeLtkqf22uTHD1emcGK6k2ZaVgngIKOen2zQK0TqkP2qwAjdBXKSwUCcERnH9wLDuH6YV1rzwCwiWpMstgOkt2kewrGLwvIB5-k9xGCI9EupUGzO8ZSlq1ag_uHK5xNoaLcs9XMjpCJdzO9sPPEbOuX4TBZZTi_X6ee7FMuicY8cj9fQtr3N4TPLUv9VHmiNrGTsAg_IM0oL7Du4uRggLB0Yk2xjSCTCwKIlEU210DoAezWZzmGdgCs5Bm83wS8HBwIMEhzk2dWgP5uf6cDARrrYJxjZZV82N98rBqRuqs85EnTzITxKUNh4WGt-AZ5kmwiziz9jB4NxxuR2c8lgSLpKR1qMoj7ILggWP3Pw6CkShisVpXOZf_LoTqCNGj6ZCwD2QnkIODVWP0vZONBVVrxSlldZZOXKho=s2010-w2010-h1898-no)](https://lh3.googleusercontent.com/6MFKHiB6EGbRpD6MFB_ISl3MYlRNnEnKHAHc0laOwYdGZmv-w7O6HubESLCclfRgDY7XbeAu6zW67YoMjJxVxYL6ohPWPtJHnQFjwK8We_aMnbDJT-xjHSywmJ1ablEFksCN7PyJVi8XNTU5KKqnr5d77xBPYBOK5nCGI7G_KPeLtkqf22uTHD1emcGK6k2ZaVgngIKOen2zQK0TqkP2qwAjdBXKSwUCcERnH9wLDuH6YV1rzwCwiWpMstgOkt2kewrGLwvIB5-k9xGCI9EupUGzO8ZSlq1ag_uHK5xNoaLcs9XMjpCJdzO9sPPEbOuX4TBZZTi_X6ee7FMuicY8cj9fQtr3N4TPLUv9VHmiNrGTsAg_IM0oL7Du4uRggLB0Yk2xjSCTCwKIlEU210DoAezWZzmGdgCs5Bm83wS8HBwIMEhzk2dWgP5uf6cDARrrYJxjZZV82N98rBqRuqs85EnTzITxKUNh4WGt-AZ5kmwiziz9jB4NxxuR2c8lgSLpKR1qMoj7ILggWP3Pw6CkShisVpXOZf_LoTqCNGj6ZCwD2QnkIODVWP0vZONBVVrxSlldZZOXKho=s2010-w2010-h1898-no)
 
 #### Randomize copies with VEX
 After `Copy to Points` node create: `Assemble` (Create packed geo = 1), `Point Wrangle`, `Unpack`. Code in wrangle:
