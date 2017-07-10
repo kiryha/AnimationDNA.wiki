@@ -843,12 +843,18 @@ for(int i=0; i<npoints(0); i++){
 }
 ```
 
-#### Randomize copies with VOP
+#### Randomize copies with VOP (orient)
 After `Scatter` before `Copy to Points` nodes add `Attribute VOP`. In `Attribute VOP`:  
 - **Scale**: geometryvopglobal1.ptnum > random > fit > bindExport (pscale)
 - **Rotate**: geometryvopglobal1.ptnum >  random > fit > degtorad > rotate > matxtoquat > bindExport (4 floats): orient
   
 [![](https://goo.gl/gfX8yz)](https://goo.gl/gfX8yz)[![](https://goo.gl/12qsfY)](https://goo.gl/12qsfY)
+
+#### Randomize copies with VOP (rot)
+Download [houdini file](https://drive.google.com/open?id=0B08-uC9HedKCZmttV1lnREo3dFE)
+[![](https://lh3.googleusercontent.com/DgUCGeKXrFpmTF5H6tbmu9MsudBUDalO0AE57bmD9SxCMZKr2JKgdNKzKFhTgTZK5ajG_jO8SJRkGm47Ic0dX7i8t-CkdSJu-0HgNPJOL68pT98ReFPqC-prU35RSMs77WLGZ_QzL75KDnlg8GjsNBnxuUGPKr8LHnFOFTb0U0VbeeJjto3eQkTScMcQeSsrqxvVEeeSUU8MrToznNwZqBwJoh3j80LOFdLKHCIgfcKpPBr8PAeDTWfr2Ox6Ou4ZPq9_MVx96cpBWZWALYWTskzxnsiJyW5MALJptwPAwPBi-Vdlf2x7qLyfnI2OUXc1eMHA6QgV1kr88ZPrsqzjJYPQHXIUVloslg3OQIIEnvlIWvD0Wc94_ViVYjRzDe5cqrSzY0PgXScWVzLAB5CZnfU3Y_Q81iW3Ueh3TDmiLF6RstAvNdU_ESQvUoTs_tNlNDI082cHI6fprC8Viii6Cxrv4pRFn1Xq7fUxQqifND5rtpCc-rZIv-NtQjDsfflcdSQ2J_XdbTjMu2SMbd3nPFVqFf6EWv-6GBE6rcgzRxRDKKrFneqWGcgW4rqjQ3azFQs5dUJZojNgubvoJavSbDnsyuC6MvxTx0fE77Psra9ZxMgq7X-eEatY=w3609-h1541-no)](https://lh3.googleusercontent.com/DgUCGeKXrFpmTF5H6tbmu9MsudBUDalO0AE57bmD9SxCMZKr2JKgdNKzKFhTgTZK5ajG_jO8SJRkGm47Ic0dX7i8t-CkdSJu-0HgNPJOL68pT98ReFPqC-prU35RSMs77WLGZ_QzL75KDnlg8GjsNBnxuUGPKr8LHnFOFTb0U0VbeeJjto3eQkTScMcQeSsrqxvVEeeSUU8MrToznNwZqBwJoh3j80LOFdLKHCIgfcKpPBr8PAeDTWfr2Ox6Ou4ZPq9_MVx96cpBWZWALYWTskzxnsiJyW5MALJptwPAwPBi-Vdlf2x7qLyfnI2OUXc1eMHA6QgV1kr88ZPrsqzjJYPQHXIUVloslg3OQIIEnvlIWvD0Wc94_ViVYjRzDe5cqrSzY0PgXScWVzLAB5CZnfU3Y_Q81iW3Ueh3TDmiLF6RstAvNdU_ESQvUoTs_tNlNDI082cHI6fprC8Viii6Cxrv4pRFn1Xq7fUxQqifND5rtpCc-rZIv-NtQjDsfflcdSQ2J_XdbTjMu2SMbd3nPFVqFf6EWv-6GBE6rcgzRxRDKKrFneqWGcgW4rqjQ3azFQs5dUJZojNgubvoJavSbDnsyuC6MvxTx0fE77Psra9ZxMgq7X-eEatY=w3609-h1541-no)
+
+
 ## Dynamic
 
 
