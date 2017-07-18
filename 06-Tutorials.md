@@ -611,7 +611,6 @@ os.environ['PYTHONPATH'] = 'C:/ShotGun_API'
 import shotgun_api3
 ```
 
-##### Import Shotgun API
 ```python
 import sys
 sys.path.append('C:/ShotGun_API')
