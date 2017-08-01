@@ -640,7 +640,7 @@ sg = shotgun_api3.Shotgun(SERVER_PATH, SCRIPT_NAME, SCRIPT_KEY)
 sg = shotgun_api3.Shotgun("https://xxx.com", login="xxx", password="xxx")
 ```
 
-##### Get project data
+##### Get shotgun project data
 ```python
 allProjects = sg.find("Project",filters=[],fields=['name'])
 project = sg.find('Project', [['name', 'is', 'FUTURAMA']] ) 
@@ -649,96 +649,102 @@ sequence = sg.find('Sequence', [['code', 'is', '010']] )
 shot = sg.find('Shot', [['code', 'is', 'SHOT_010']]) 
 ```
 
-##### Create shot
+##### Create a shot in shotgun
 ```python
-dataShot = {'project':project, 'sg_sequence': sequence, 'code':'SHOT_010' }
+dataShot = {'project': project, 'sg_sequence': sequence, 'code':'SHOT_010' }
 addShot = sg.create('Shot', dataShot) # Create a shot
 ```
-##### Get asset list
-```python
-getAssets = sg.find( "Asset", [( 'project.Project.name', 'is', 'FUTURAMA' )], [ 'code' ])
-getAssetNames = sorted([asset.get('code', "(no name)") for asset in getAssets])
-```
 
-##### Get asset by name
-```python
-asset = sg.find("Asset", [["project", "is", project], ["code", "is", 'BENDER']])
-```
+#### Find a shot by SHOT NAME in shotgun
+```Python
+shot = sg.find('Shot', [['code', 'is', 'SHOT_010' ]]) # Option A
 
-##### Get shot links
+filters = [ ['project', 'is', {'type': 'Project', 'id': 106}], ['code', 'is', 'SHOT_010'] ]
+shot = sg.find_one('Shot', filters) # Option B
+```
+##### Modfy shot in shotgun
+```Python
+data = { 'description': 'Hello, world!', 'sg_status_list': 'ip' } 
+result = sg.update('Shot', shot['id'], data)
+```
+##### Get shotgun shot links
 ```python
 filters = [['shot','is', {'type':'Shot','id':1169}]]
 fields = ['asset','shot','sg_continuity_note']
 linkedAssets = sg.find('AssetShotConnection',filters, fields)
 ```
-##### List of Drafts
+
+##### Get asset list in shotgun
 ```python
-# MISC
-project = sg.find('Project', [['name', 'is', 'FUTURAMA']] )
-schema = sg.schema_read()
-allProjects = sg.find("Project",filters=[],fields=['name'])
+getAssets = sg.find( "Asset", [( 'project.Project.name', 'is', 'FUTURAMA' )], [ 'code' ])
+getAssetNames = sorted([asset.get('code', "(no name)") for asset in getAssets])
+```
 
-# Get USER
-listUsers = sg.find ('HumanUser',  [ ], ['name', 'login'])
+##### Get shotgun asset by name
+```python
+asset = sg.find("Asset", [["project", "is", project], ["code", "is", 'BENDER']])
+```
 
-filters = [[ 'login', 'is', userLogin ]]
-user = sg.find('HumanUser', filters)
+##### Shotgun USERs
+```python
+dicUsersAll = sg.find ('HumanUser',  [ ], ['name', 'login', 'department'])
+dicUserProject = sg.find('Project', [[ 'name', 'is', 'FUTURAMA' ]], ['users'] )[0]['users']
+userByName = sg.find('HumanUser', [[ 'name', 'is', 'Kiryha Krysko' ]])
+'''
 
-# Create a SHOT
-data = { 'project': project[0], 'code': 'SHOT_010', 'sg_status_list': 'rdy' }
-result = sg.create('Shot', data)
 
-# Find a shot by SHOT NAME (A)
-shot = sg.find('Shot', [['code', 'is', 'SHOT_010' ]]) 
-
-# Find a shot by SHOT NAME (B)
-filters = [ ['project', 'is', {'type': 'Project', 'id': 106}], ['code', 'is', 'SHOT_010'] ]
-shot = sg.find_one('Shot', filters)
-
-# Modfy shot
-data = { 'description': 'Hello, world!', 'sg_status_list': 'ip' } 
-result = sg.update('Shot', shot['id'], data)
-
-# Create Task for shot
+##### Create Task for shot in shotgun
+```Python
 data = {
     'project': {'type':'Project', 'id':106},
     'content': 'Color',
     'entity': {'type':'Shot', 'id':shot['id']}
     }
 result = sg.create('Task', data)
+```
 
-# Find a Task by TASK ID
+##### Find a Task by TASK ID 
+```Python
 task = sg.find('Task', [['id', 'is',  8082 ]]) 
-
-# Find a Task by TASK NAME and SHOT ID
+```
+##### Find a Task by TASK NAME and SHOT ID
+```Python
 ds_filters = [ ['project', 'is', {'type': 'Project', 'id': '106}] , ['sg_status_list', 'is', 'wtg'] ]
 fields = ['sg_internal_rounds', 'sg_status_list']
 task = sg.find('Task', ds_filters, fields)
+```
 
-
-# Modify Task
+##### Modify Task
+```Python
 data = { 'sg_description': 'Hello, WORLD!', 'sg_internal_rounds': 0 } 
 result = sg.update('Task', 8481, data)
+'''
 
-# Find all tasks with upstream_tasks != None
+##### Find all tasks with upstream_tasks != None
+```Python
 ds_filters = [  ['project', 'is', {'type': 'Project', 'id': 106}] ] # Get ALL tsks in project 
 fields = ['upstream_tasks', 'sg_status_list'] # Filter dictionary keys
 listTasks = sg.find("Task", ds_filters, fields)
 for i in listTasks:
     if i['upstream_tasks'] != None:
         print 'Task id {0} has {1} upstream_tasks'.format(i['id'], i['upstream_tasks'] )
+```
         
-# List tasks with STATUS = WTG, which are downstream of eventEntity
+##### List tasks with STATUS = WTG, which are downstream of eventEntity
+```Python
 eventEntity = {'type': 'Task', 'id': 8481}   # Task where STATUS was switch to DONE     
 ds_filters = [ ['upstream_tasks', 'is', eventEntity ], ['sg_status_list', 'is', 'wtg'] ]
 fields = [ 'sg_internal_rounds' ]
 listTasks = sg.find("Task", ds_filters, fields)
 print listTasks
-
-# Upload thumb
+```
+##### Upload thumb
+```Python
 sg.upload_thumbnail('Shot', 1234, 'C:/XXX/pamela_01.JPG')
+```
 
-# Create  version linked to a shot
+##### Create  version linked to a shot
+```Python
 filters = [ ['project', 'is', {'type': 'Project', 'id': 106}],
             ['entity', 'is',{'type':'Shot', 'id': 1234}],
             ['content', 'is', 'Color'] ]
@@ -750,8 +756,10 @@ data = { 'project': {'type': 'Project','id': 106},
          'entity': {'type': 'Shot', 'id': 1234},
          'sg_task': {'type': 'Task', 'id': task['id']} }
 result = sg.create('Version', data)
+```
 
-# Set all project tasks
+##### Set all project tasks
+```Python
 dicSetup = {'upstream_tasks' : None, 'sg_status_list' : 'wtg'}
 project = {'type': 'Project', 'id': 106}
 
@@ -761,19 +769,24 @@ def batchSetTask( field, value ):
         if i[field] != value:
             sg.update("Task", i['id'], data = { field : value })
 
-
 for field, value in dicSetup.iteritems():
     batchSetTask( field, value )
     print '{0} : {1}'.format(field, value)
+```
     
-# Create group
+#### Create shotgun group
+```Python
 dataCreate = { 'code': 'GROUP_ART', 'users': [ { "type": "HumanUser", "id": 86 },{ "type": "HumanUser", "id": 225 } ] } 
 grpCreate = sg.create('Group', dataCreate)
+```
 
-# Find group
+##### Find shotgun group
+```Python
 sg_group = sg.find('Group', [['code', 'is',  'GROUP_ART' ]], ['users'])
+```
 
-# Modify group
+# Modify shotgun group
+```Python
 listUsersOld = sg_group[0]['users']
 listUsersAdd = [{'type': 'HumanUser', 'id': 222}]
 listUsersNew = listUsersOld + listUsersAdd
@@ -781,6 +794,8 @@ listUsersNew = listUsersOld + listUsersAdd
 dataUpdate = {'code': 'GROUP_ART', 'users': listUsersNew } 
 grpUpdate = sg.update('Group',  grpCreate['id'], dataUpdate)
 ```
+
+
 ## Python for Nuke
 Import python nuke module:
 ```python
