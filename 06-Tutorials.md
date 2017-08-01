@@ -408,6 +408,15 @@ def setArnold(*args):
         pm.setAttr('defaultRenderGlobals.currentRenderer', 'arnold')
 ```
 
+##### Switch path in Arnold standIn
+```Python
+import pymel.core as pm
+for i in pm.ls(sl=True) # select ai standIns:
+    old_value =  i.dso.get()
+    new_value = 'C:/RedCow.ass'
+    i.dso.set(new_value)
+```
+
 ##### Create Arnold AOV
 ```python
 import mtoa.aovs as aovs
