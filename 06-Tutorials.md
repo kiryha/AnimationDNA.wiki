@@ -659,7 +659,7 @@ addShot = sg.create('Shot', dataShot) # Create a shot
 ```Python
 shot = sg.find('Shot', [['code', 'is', 'SHOT_010' ]]) # Option A
 
-filters = [ ['project', 'is', {'type': 'Project', 'id': 106}], ['code', 'is', 'SHOT_010'] ]
+filters = [['project','is',{'type': 'Project', 'id': 106}],['code', 'is', 'SHOT_010']]
 shot = sg.find_one('Shot', filters) # Option B
 ```
 ##### Modfy shot in shotgun
@@ -686,11 +686,11 @@ asset = sg.find("Asset", [["project", "is", project], ["code", "is", 'BENDER']])
 ```
 
 ##### Shotgun USERs
-```python
+```Python
 dicUsersAll = sg.find ('HumanUser',  [ ], ['name', 'login', 'department'])
-dicUserProject = sg.find('Project', [[ 'name', 'is', 'FUTURAMA' ]], ['users'] )[0]['users']
+dicUserProject = sg.find('Project', [['name', 'is', 'FUTURAMA']], ['users'] )[0]['users']
 userByName = sg.find('HumanUser', [[ 'name', 'is', 'Kiryha Krysko' ]])
-'''
+```
 
 
 ##### Create Task for shot in shotgun
@@ -718,7 +718,7 @@ task = sg.find('Task', ds_filters, fields)
 ```Python
 data = { 'sg_description': 'Hello, WORLD!', 'sg_internal_rounds': 0 } 
 result = sg.update('Task', 8481, data)
-'''
+```
 
 ##### Find all tasks with upstream_tasks != None
 ```Python
@@ -785,7 +785,7 @@ grpCreate = sg.create('Group', dataCreate)
 sg_group = sg.find('Group', [['code', 'is',  'GROUP_ART' ]], ['users'])
 ```
 
-# Modify shotgun group
+##### Modify shotgun group
 ```Python
 listUsersOld = sg_group[0]['users']
 listUsersAdd = [{'type': 'HumanUser', 'id': 222}]
