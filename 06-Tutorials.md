@@ -824,14 +824,14 @@ print cam['xpos'].value()
 ```python
 nuke.tprint('<<  HELLO {}!  >>'.format('WORLD'))
 ```
-#### Add string knob to Project Settings
+#### Add string knob to the Project Settings
 ```python
-# Add a string knob to the Project Settings node ('name', 'interfaceName')
+# Add knob ('name', 'interfaceName')
 nuke.root().addKnob(nuke.Multiline_Eval_String_Knob('userData', 'User Data'))
 nuke.root()['userData'].setValue('XXX') # Set value
+listRootKnobs = nuke.root().knobs().keys() # List all knobs
+getUserData = nuke.root()['userData'].value() # Get custom knob value
 ```
-listRootKnobs = nuke.root().knobs().keys()
-getUserData = nuke.root()['userData'].value() # Result: 'XXX'
 
 ## Arnold rendering techniques
 #### Arnold linear workflow for Maya 2016 ext 2 (2016.5)
