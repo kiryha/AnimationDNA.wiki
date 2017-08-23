@@ -846,6 +846,29 @@ nuke.root()['userData'].setValue('XXX') # Set value
 listRootKnobs = nuke.root().knobs().keys() # List all knobs
 getUserData = nuke.root()['userData'].value() # Get custom knob value
 ```
+## PySide
+```Python
+# Base template to create UI files
+# WIDGET
+
+from PySide.QtGui import *
+from PySide.QtCore import *
+
+class window_A(QWidget):
+    def __init__(self):
+        super(window_A, self).__init__()
+        layout = QHBoxLayout()
+        self.setLayout(layout)
+        self.resize(300,100)
+
+
+if __name__ == '__main__':
+    app = QApplication([])
+    widget = window_A()
+
+    widget.show()
+    app.exec_()
+```
 
 ## Arnold rendering techniques
 #### Arnold linear workflow for Maya 2016 ext 2 (2016.5)
