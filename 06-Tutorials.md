@@ -809,9 +809,8 @@ dataUpdate = {'code': 'GROUP_ART', 'users': listUsersNew }
 grpUpdate = sg.update('Group',  grpCreate['id'], dataUpdate)
 ```
 
-
 ## Python for Nuke
-Import python nuke module:
+#### Import python nuke module:
 ```python
 import nuke
 ```
@@ -847,10 +846,8 @@ listRootKnobs = nuke.root().knobs().keys() # List all knobs
 getUserData = nuke.root()['userData'].value() # Get custom knob value
 ```
 ## PySide
+#### Base PySide **Window** widget
 ```Python
-# Base template to create UI files
-# WIDGET
-
 from PySide.QtGui import *
 from PySide.QtCore import *
 
@@ -865,6 +862,29 @@ class window_A(QWidget):
 if __name__ == '__main__':
     app = QApplication([])
     widget = window_A()
+
+    widget.show()
+    app.exec_()
+```
+#### Base PySide **Main Window** widget
+```Python
+# Base template to create UI files
+# MAIN WINDOW
+
+from PySide.QtGui import *
+from PySide.QtCore import *
+
+class windowMain_A(QMainWindow):
+    def __init__(self):
+        super(windowMain_A, self).__init__()
+        # widget
+        self.widget = QWidget(self)
+        self.setCentralWidget(self.widget)
+
+
+if __name__ == '__main__':
+    app = QApplication([])
+    widget = windowMain_A()
 
     widget.show()
     app.exec_()
