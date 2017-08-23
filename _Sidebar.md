@@ -15,6 +15,7 @@
   - [PyNuke](06-Tutorials#python-for-nuke)
   - [Ftrack API](06-Tutorials#ftrack-examples)
   - [Shotgun API](06-Tutorials#shotgun-examples)
+  - [PySide](06-Tutorials#pyside)
   - [Arnold](06-Tutorials#arnold-rendering-techniques)
   - [Cinematography](06-Tutorials#cinematography)
   - [Houdini](06-Tutorials#houdini)
