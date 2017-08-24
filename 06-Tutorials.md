@@ -868,9 +868,6 @@ if __name__ == '__main__':
 ```
 #### Base PySide **Main Window** widget
 ```Python
-# Base template to create UI files
-# MAIN WINDOW
-
 from PySide.QtGui import *
 from PySide.QtCore import *
 
