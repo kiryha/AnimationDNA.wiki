@@ -200,10 +200,12 @@ When you will pass first painful steps and get awkward blocks of more or less wo
 
 #### Classes
 
-CLASS - template for creating objects. The class can be also defined as a new custom type(string, float, int etc) in Python.  
+CLASS - template for creating objects.  
 OBJECT - instance of a class  
 METHOD - function defined in a class  
 ATTRIBUTE - variable bound to an instance of a class
+
+Also, a class can be defined as a new custom type (string, float, int etc) in Python.
 
 ```Python
 from pythonFile import classA
