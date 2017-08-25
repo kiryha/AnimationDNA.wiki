@@ -198,8 +198,9 @@ When you will pass first painful steps and get awkward blocks of more or less wo
 ##### Code characteristics
 `code scope = correctness*3 + design*2 + style`
 
-##### Terms of developers
-CLASS - template for creating objects  
+#### Classes
+
+CLASS - template for creating objects. The class can be also defined as a new custom type(string, float, int etc) in Python.  
 OBJECT - instance of a class  
 METHOD - function defined in a class  
 ATTRIBUTE - variable bound to an instance of a class
