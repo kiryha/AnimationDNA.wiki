@@ -211,7 +211,7 @@ Also, a class can be defined as a new custom type (string, float, int etc) in Py
 from pythonFile import classA
 instance = classA()
 
-# instance.methodA == classA.metodA(instance)
+# instance.methodA() == classA.metodA(instance)
 ```
 
 ### Programming practice
