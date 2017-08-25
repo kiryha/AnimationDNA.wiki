@@ -2,9 +2,9 @@
 # Tutorials
 In this section located techniques, tips and tricks which are not related to Animation DNA directly.  
 First step in Animation DNA learning is [Quick start](01-Quick-start) tutorial  
-[Quick start](01-Quick-start)  |  [Programming](#programming-with-pymel-for-artists)  |  [Arnold](#arnold-rendering-techniques)  |  [Cinematography](#cinematography)  | [Houdini](#houdini)
+[Quick start](01-Quick-start)  |  [Programming](#programming-with-python-for-artists)  |  [Arnold](#arnold-rendering-techniques)  |  [Cinematography](#cinematography)  | [Houdini](#houdini)
 
-## Programming with PyMel for artists
+## Programming with Python for artists
 If you think that you have artistic brain and developing is beyond your possibilities, believe me, your just lazy. 
 
 You dont need any unique knowledge or special brain structure. You just need willingness to code and necessity of practical application of developing(and you defiantly have it if you work in Maya).
