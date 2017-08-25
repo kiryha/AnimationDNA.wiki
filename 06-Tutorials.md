@@ -207,9 +207,9 @@ ATTRIBUTE - variable bound to an instance of a class
 
 ```Python
 from pythonFile import classA
-c = classA()
+instance = classA()
 
-# c.methodA == classA.metodA(c)
+# instance.methodA == classA.metodA(instance)
 ```
 
 ### Programming practice
