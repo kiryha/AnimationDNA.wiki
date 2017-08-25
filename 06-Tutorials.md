@@ -205,6 +205,13 @@ OBJECT - instance of a class
 METHOD - function defined in a class  
 ATTRIBUTE - variable bound to an instance of a class
 
+```Python
+from pythonFile import classA
+c = classA()
+
+# c.methodA == classA.metodA(c)
+```
+
 ### Programming practice
 Here you will find procedures for most common tasks in Maya.
 
