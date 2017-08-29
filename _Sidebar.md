@@ -11,7 +11,7 @@
   - [Houdini integration](09-Houdini#houdini-to-animation-dna-integration)
 * [Tutorials](06-Tutorials)
   - [Quick Start](01-Quick-start)
-  - [PyMel](06-Tutorials#programming-with-pymel-for-artists)
+  - [PyMel](06-Tutorials#programming-with-python-for-artists)
   - [PyNuke](06-Tutorials#python-for-nuke)
   - [Ftrack API](06-Tutorials#ftrack-examples)
   - [Shotgun API](06-Tutorials#shotgun-examples)
