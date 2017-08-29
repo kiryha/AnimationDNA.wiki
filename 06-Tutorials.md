@@ -824,6 +824,10 @@ grpUpdate = sg.update('Group',  grpCreate['id'], dataUpdate)
 ```python
 import nuke
 ```
+#### Nuke as a Python Module in external editor
+- Create `usrlocal.pth` in `C:\Python27\Lib\site-packages`  
+- Add `C:\Program Files\Nuke 9.0v7\lib\site-packages` line to a `usrlocal.pth`
+
 #### Create nodes
 ```python
 reader = nuke.createNode ('Read', 'name {0} file {1}'.format(<nodeName>, <pathToFile>))
