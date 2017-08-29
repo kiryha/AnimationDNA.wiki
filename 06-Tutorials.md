@@ -205,7 +205,8 @@ OBJECT - instance of a class
 METHOD - function defined in a class  
 ATTRIBUTE - variable bound to an instance of a class
 
-Also, a class can be defined as a new custom type (string, float, int etc) in Python.
+Also, a CLASS can be defined as a new custom type (string, float, int etc) in Python.  
+Also, OBJECT can be defined as a sum of some `data` and `code`, manipulating this data. Encapsulation is a mechanism for joining(suming) data and code.
 
 ```Python
 from pythonFile import classA
