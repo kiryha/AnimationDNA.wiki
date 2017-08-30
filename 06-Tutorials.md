@@ -891,6 +891,27 @@ class windowMain_A(QMainWindow):
         self.widget = QWidget(self)
         self.setCentralWidget(self.widget)
         self.resize(300,100) # Resize Main Window
+
+if __name__ == '__main__':
+    app = QApplication([])
+    widget = windowMain_A()
+
+    widget.show()
+    app.exec_()
+```
+
+
+#### Base PySide **Main Window** with widgets
+```Python
+from PySide.QtGui import *
+
+class windowMain_A(QMainWindow):
+    def __init__(self):
+        super(windowMain_A, self).__init__()
+        # Add Window widget to a Main Window
+        self.widget = QWidget(self)
+        self.setCentralWidget(self.widget)
+        self.resize(300,100) # Resize Main Window
         # Create layout
         self.layout = QHBoxLayout()
         self.widget.setLayout(self.layout)
