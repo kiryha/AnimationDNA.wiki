@@ -861,24 +861,6 @@ listRootKnobs = nuke.root().knobs().keys() # List all knobs
 getUserData = nuke.root()['userData'].value() # Get custom knob value
 ```
 ## PySide
-#### Base PySide widget
-```Python
-from PySide.QtGui import *
-
-class window_A(QWidget):
-    def __init__(self):
-        super(window_A, self).__init__()
-        layout = QHBoxLayout()
-        self.setLayout(layout)
-
-if __name__ == '__main__':
-    app = QApplication([])
-    widget = window_A()
-
-    widget.show()
-    app.exec_()
-```
-
 #### Base PySide **Window** widget
 ```Python
 from PySide.QtGui import *
@@ -886,10 +868,9 @@ from PySide.QtGui import *
 class window_A(QWidget):
     def __init__(self):
         super(window_A, self).__init__()
-        layout = QHBoxLayout()
-        self.setLayout(layout)
-        self.resize(300,100)
-
+        layout = QHBoxLayout() # Create horisontal layout
+        self.setLayout(layout) # Use horisontal layout to place widgets in window
+        self.resize(300,100) # resize window
 
 if __name__ == '__main__':
     app = QApplication([])
@@ -898,6 +879,7 @@ if __name__ == '__main__':
     widget.show()
     app.exec_()
 ```
+
 #### Base PySide **Main Window** widget
 ```Python
 from PySide.QtGui import *
@@ -905,10 +887,18 @@ from PySide.QtGui import *
 class windowMain_A(QMainWindow):
     def __init__(self):
         super(windowMain_A, self).__init__()
-        # widget
+        # Add Window widget to a Main Window
         self.widget = QWidget(self)
         self.setCentralWidget(self.widget)
+        self.resize(300,100) # Resize Main Window
+        # Create layout
+        self.layout = QHBoxLayout()
+        self.widget.setLayout(self.layout)
 
+        # Create BUTTON widget
+        self.button_A = QPushButton('PRESS ME')       
+        # Add button to a layout
+        self.layout.addWidget(self.button_A)
 
 if __name__ == '__main__':
     app = QApplication([])
