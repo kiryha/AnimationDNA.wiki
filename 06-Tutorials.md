@@ -864,7 +864,6 @@ getUserData = nuke.root()['userData'].value() # Get custom knob value
 #### Base PySide widget
 ```Python
 from PySide.QtGui import *
-from PySide.QtCore import *
 
 class window_A(QWidget):
     def __init__(self):
@@ -883,7 +882,6 @@ if __name__ == '__main__':
 #### Base PySide **Window** widget
 ```Python
 from PySide.QtGui import *
-from PySide.QtCore import *
 
 class window_A(QWidget):
     def __init__(self):
@@ -903,7 +901,6 @@ if __name__ == '__main__':
 #### Base PySide **Main Window** widget
 ```Python
 from PySide.QtGui import *
-from PySide.QtCore import *
 
 class windowMain_A(QMainWindow):
     def __init__(self):
