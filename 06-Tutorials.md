@@ -861,6 +861,10 @@ listRootKnobs = nuke.root().knobs().keys() # List all knobs
 getUserData = nuke.root()['userData'].value() # Get custom knob value
 ```
 ## PySide
+Possible to run example code in default Python enviroment (you will need to install PySide) or in Maya and Nuke, than you will need to delete `app = QApplication([])` and `app.exec_()` lines.
+#### Install PySide
+Run command prompt, enter: `pip install PySide`
+
 #### Base PySide Window widget
 ```Python
 from PySide.QtGui import *
