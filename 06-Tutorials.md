@@ -962,11 +962,11 @@ if __name__ == '__main__':
     app.exec_()
 ```
 
-#### File browser
+#### File inspector
 ```Python
-# Save this code as python file on HDD
+# Save this code as Python file on HDD
 # Top Window: list of files in current directory
-# Bottom Window: content of selected in Top Window flie
+# Bottom Window: content of selected in Top Window file
 
 import os
 from PySide.QtGui import *
@@ -988,7 +988,7 @@ class windowTree(QWidget):
 
         self.fillList()
 
-    def fillList(self): # Fill Top Window with list of files in current directory
+    def fillList(self): # Fill Top Window with a list of files in the current directory
         def updateText(item): # Show selected file content in Bottom Window
             # Read selected file content
             text = open(os.path.join(path, item.text())).read() 
