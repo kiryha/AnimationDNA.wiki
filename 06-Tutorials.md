@@ -962,6 +962,51 @@ if __name__ == '__main__':
     app.exec_()
 ```
 
+#### File browser
+```Python
+# Save this code as python file on HDD
+# Top Window: list of files in current directory
+# Bottom Window: content of selected in Top Window flie
+
+import os
+from PySide.QtGui import *
+
+# Get path to this file on HDD
+path = os.path.dirname(__file__)
+
+
+class windowTree(QWidget):
+    def __init__(self):
+        super(windowTree, self).__init__()
+        self.LY = QVBoxLayout(self)
+
+        self.list = QListWidget()
+        self.txt = QTextBrowser()
+
+        self.LY.addWidget(self.list)
+        self.LY.addWidget(self.txt)
+
+        self.fillList()
+
+    def fillList(self): # Fill Top Window with list of files in current directory
+        def updateText(item): # Show selected file content in Bottom Window
+            text = open(os.path.join(path, item.text())).read() # Read selected file content
+            self.txt.setText(text) # Show content in Bottom List
+
+        for i in os.listdir(path):
+            self.list.addItem(i) # Add file to a Top Window
+
+        self.list.itemClicked.connect(updateText) # Run updateText procedure when file is selected in Top Window
+
+if __name__ == '__main__':
+    app = QApplication([])
+    widget = windowTree()
+
+    widget.show()
+    app.exec_()
+```
+
+
 ## Arnold rendering techniques
 #### Arnold linear workflow for Maya 2016 ext 2 (2016.5)
 Turn on color management in Maya settings, set all to 1.0 in Gamma Correction section of Arnold render setting.
