@@ -990,13 +990,15 @@ class windowTree(QWidget):
 
     def fillList(self): # Fill Top Window with list of files in current directory
         def updateText(item): # Show selected file content in Bottom Window
-            text = open(os.path.join(path, item.text())).read() # Read selected file content
+            # Read selected file content
+            text = open(os.path.join(path, item.text())).read() 
             self.txt.setText(text) # Show content in Bottom List
 
         for i in os.listdir(path):
             self.list.addItem(i) # Add file to a Top Window
 
-        self.list.itemClicked.connect(updateText) # Run updateText procedure when file is selected in Top Window
+        # Run updateText procedure when file is selected in Top Window
+        self.list.itemClicked.connect(updateText) 
 
 if __name__ == '__main__':
     app = QApplication([])
