@@ -861,7 +861,7 @@ listRootKnobs = nuke.root().knobs().keys() # List all knobs
 getUserData = nuke.root()['userData'].value() # Get custom knob value
 ```
 ## PySide
-#### Base PySide **Window** widget
+#### Base PySide Window widget
 ```Python
 from PySide.QtGui import *
 
@@ -880,7 +880,7 @@ if __name__ == '__main__':
     app.exec_()
 ```
 
-#### Base PySide **Main Window** widget
+#### Base PySide Main Window widget
 ```Python
 from PySide.QtGui import *
 
@@ -890,7 +890,6 @@ class windowMain_A(QMainWindow):
         # Add Window widget to a Main Window
         self.widget = QWidget(self)
         self.setCentralWidget(self.widget)
-        self.resize(300,100) # Resize Main Window
 
 if __name__ == '__main__':
     app = QApplication([])
@@ -901,29 +900,59 @@ if __name__ == '__main__':
 ```
 
 
-#### Base PySide **Main Window** with widgets
+#### PySide Main Window with widgets
 ```Python
 from PySide.QtGui import *
 
-class windowMain_A(QMainWindow):
+class windowMain(QMainWindow):
     def __init__(self):
-        super(windowMain_A, self).__init__()
+        super(windowMain, self).__init__()
         # Add Window widget to a Main Window
         self.widget = QWidget(self)
-        self.setCentralWidget(self.widget)
-        self.resize(300,100) # Resize Main Window
+        self.setCentralWidget(self.widget) # Set QWidget as main widget of windowMain
+        self.setWindowTitle('TEMPLATE')
+        self.resize(200,100) # Resize Main Window
         # Create layout
-        self.layout = QHBoxLayout()
-        self.widget.setLayout(self.layout)
+        self.lay = QVBoxLayout()
+        self.widget.setLayout(self.lay)
+        # CREATE WIDGETS
+        #Create Menu bar
+        self.menu_bar = QMenuBar()
+        self.setMenuBar(self.menu_bar)
+        self.menu_A = QMenu('Menu')
+        self.action_A = QAction('Run Action', self)
+        # Create window widgets
+        self.label_A = QLabel('Enter text and press the button')
+        self.input_A = QLineEdit()
+        self.button_A = QPushButton('PRESS ME')
+        # Status Bar
+        self.status_bar = QStatusBar()
+        self.setStatusBar(self.status_bar)
 
-        # Create BUTTON widget
-        self.button_A = QPushButton('PRESS ME')       
-        # Add button to a layout
-        self.layout.addWidget(self.button_A)
+        # Add widgets to layout
+        self.menu_bar.addMenu(self.menu_A)
+        self.menu_A.addAction(self.action_A)
+
+        self.lay.addWidget(self.label_A)
+        self.lay.addWidget(self.input_A)
+        self.lay.addWidget(self.button_A)
+
+        # Connect functions
+        self.action_A.triggered.connect(self.function_A)
+        self.button_A.clicked.connect(self.function_B)
+
+    # CREATE WINDOW FUNCTIONS
+    def function_A(self):
+        message = '>> HELLO, WORLD!'
+        self.status_bar.showMessage(message)
+
+    def function_B(self):
+        input = self.input_A.text()
+        self.status_bar.showMessage('>> PRESSED: {}'.format(input))
 
 if __name__ == '__main__':
     app = QApplication([])
-    widget = windowMain_A()
+    widget = windowMain()
 
     widget.show()
     app.exec_()
