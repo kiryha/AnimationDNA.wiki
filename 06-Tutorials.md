@@ -1045,6 +1045,115 @@ if __name__ == '__main__':
     widget.show()
     app.exec_()
 ```
+#### PySide separate UI and functions
+```Python
+from PySide.QtGui import *
+
+# TOOL UI`s
+# Main toolkit UI
+class UI_toolkit_MAIN(object):
+    def setupUi(self, mainwin):
+        # CREATE MAIN WINDOW
+        self.widget = QWidget(mainwin) # Create Window widget
+        self.setCentralWidget(self.widget) # Add Window widget to a Main Window
+        self.setWindowTitle('TEMPLATE') # Title Main window
+        self.resize(200,100) # Resize Main Window
+        self.setFocus() # Set active widget Main window
+        self.LAY_MAIN = QVBoxLayout(self.widget) # Create layout for Window
+
+        # CREATE TOP BLOCK
+        # Create vertical TOP layout
+        self.layout_A = QVBoxLayout()
+        # Create widgets for the TOP layout
+        self.label_A = QLabel('Enter text and press OK button')
+        self.input_A = QLineEdit()
+        self.input_A.setPlaceholderText('TYPE')
+        # Add widgets to TOP layout
+        self.layout_A.addWidget(self.label_A)
+        self.layout_A.addWidget(self.input_A)
+        # Add TOP layout to MAIN LAYOUT
+        self.LAY_MAIN.addLayout(self.layout_A)
+
+        # CREATE BOTTOM BLOCK
+        # Create horizontal BOTTOM layout
+        self.layout_B = QHBoxLayout()
+        # Create widgets for the BOTTOM layout
+        self.button_A = QPushButton('SUB TOOL')
+        self.button_B = QPushButton('SHOW')
+        # Add widgets to BOTTOM layout
+        self.layout_B.addWidget(self.button_A)
+        self.layout_B.addWidget(self.button_B)
+        # Add BOTTOM layout to MAIN LAYOUT
+        self.LAY_MAIN.addLayout(self.layout_B)
+
+        # CREATE MENU BAR
+        # Create menu bar widgets
+        self.menu_bar = QMenuBar()
+        self.setMenuBar(self.menu_bar)
+        self.menu_A = QMenu('Menu')
+        self.action_A = QAction('Run Action', self)
+        # Add menu widgets to MENU
+        self.menu_bar.addMenu(self.menu_A)
+        self.menu_A.addAction(self.action_A)
+
+        # CREATE STATUS BAR
+        self.status_bar = QStatusBar()
+        self.setStatusBar(self.status_bar)
+
+# Subtool UI
+class UI_subTool_A(object):
+    def setupUi(self, win):
+        self.LAY_MAIN = QHBoxLayout(win)
+        self.resize(100, 50)
+
+        self.label_A = QLabel()
+        self.LAY_MAIN.addWidget(self.label_A)
+
+# TOOL FUNCTIONALITY
+# Main toolkit functionality
+class toolkit_MAIN(QMainWindow, UI_toolkit_MAIN):
+    def __init__(self):
+        QMainWindow.__init__(self)
+        self.setupUi(self)
+
+        # CONNECT FUNCTIONS
+        self.action_A.triggered.connect(self.function_A)
+        self.button_A.clicked.connect(self.runWindow)
+        self.button_B.clicked.connect(self.function_B)
+
+    # CREATE FUNCTIONS
+    def function_A(self):
+        input = self.input_A.text()
+        message = '>> HELLO, {}!'.format(input.upper())
+        self.status_bar.showMessage(message)
+
+    def function_B(self):
+        input = self.input_A.text()
+        self.status_bar.showMessage('>> ENTERED: {}'.format(input))
+
+    def runWindow(self):
+        input = self.input_A.text()
+        self.subtool = subTool_A(input)
+        self.subtool.show()
+
+# Subtool functionality
+class subTool_A(QWidget, UI_subTool_A):
+    def __init__(self,input):
+        QWidget.__init__(self)
+        self.setupUi(self)
+        self.label_A.setText(input)
+
+    # RUN A TOOL
+
+# RUN TOOL
+if __name__ == '__main__':
+    app = QApplication([])
+    tool = toolkit_MAIN()
+    tool.show()
+    app.exec_()
+
+
+```
 
 #### File inspector
 ```Python
