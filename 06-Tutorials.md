@@ -862,6 +862,9 @@ getUserData = nuke.root()['userData'].value() # Get custom knob value
 ```
 ## PySide
 Possible to run example code in default Python enviroment (you will need to install PySide) or in Maya and Nuke, than you will need to delete `app = QApplication([])` and `app.exec_()` lines.
+
+`event (signal) >>> handler (slot)`
+
 #### Install PySide
 Run command prompt, enter: `pip install PySide`
 
