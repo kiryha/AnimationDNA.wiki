@@ -912,11 +912,11 @@ class windowMain(QMainWindow):
     def __init__(self):
         super(windowMain, self).__init__()
         # CREATE MAIN WINDOW
-        self.widget = QWidget(self) # Add Window widget to a Main Window
-        self.setCentralWidget(self.widget) # Set Window widget as main widget of windowMain
+        self.widget = QWidget(self) # Create Window widget
+        self.setCentralWidget(self.widget) # Add Window widget to a Main Window
         self.setWindowTitle('TEMPLATE') # Title Main window
         self.resize(200,100) # Resize Main Window
-        self.LAY_MAIN = QVBoxLayout(self.widget) # Create MAIN layout
+        self.LAY_MAIN = QVBoxLayout(self.widget) # Create layout for Window
 
         # CREATE TOP BLOCK
         # Create vertical TOP layout
