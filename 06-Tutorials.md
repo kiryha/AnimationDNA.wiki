@@ -887,7 +887,7 @@ if __name__ == '__main__':
     app.exec_()
 ```
 
-#### Base PySide Main Window widget
+#### Base PySide Main Window
 ```Python
 from PySide.QtGui import *
 
@@ -905,9 +905,72 @@ if __name__ == '__main__':
     widget.show()
     app.exec_()
 ```
+#### PySide Main window with widgets
+```Python
+from PySide.QtGui import *
+
+class windowMain(QMainWindow):
+    def __init__(self):
+        super(windowMain, self).__init__()
+        # CREATE MAIN WINDOW
+        self.widget = QWidget(self) # Create Window widget
+        self.setCentralWidget(self.widget) # Add Window widget to a Main Window
+        self.setWindowTitle('TEMPLATE') # Title Main window
+        self.resize(200,100) # Resize Main Window
+        self.setFocus() # Set active widget Main window
+        self.LAY_MAIN = QVBoxLayout(self.widget) # Create layout for Window
+
+        # CREATE MAIN WIDGETS
+        self.label_A = QLabel('Enter text and press OK button')
+        self.input_A = QLineEdit()
+        self.button_A = QPushButton('WIN')
+        self.LAY_MAIN.addWidget(self.label_A)
+        self.LAY_MAIN.addWidget(self.input_A)
+        self.LAY_MAIN.addWidget(self.button_A)
+
+        # CREATE MENU BAR
+        # Create menu bar widgets
+        self.menu_bar = QMenuBar()
+        self.setMenuBar(self.menu_bar)
+        self.menu_A = QMenu('Menu')
+        self.action_A = QAction('Run Action', self)
+        # Add menu widgets to MENU
+        self.menu_bar.addMenu(self.menu_A)
+        self.menu_A.addAction(self.action_A)
+
+        # CREATE STATUS BAR
+        self.status_bar = QStatusBar()
+        self.setStatusBar(self.status_bar)
+
+        # CONNECT FUNCTIONS
+        self.action_A.triggered.connect(self.function_A)
+        self.button_A.clicked.connect(self.function_B)
 
 
-#### PySide Main Window with widgets
+    # CREATE FUNCTIONS
+    def function_A(self):
+        input = self.input_A.text()
+        message = '>> HELLO, {}!'.format(input.upper())
+        self.status_bar.showMessage(message)
+
+    def function_B(self):
+        input = self.input_A.text()
+        self.status_bar.showMessage('>> ENTERED: {}'.format(input))
+
+    def runWindow(self):
+        input = self.input_A.text()
+        self.winA = window_A(input)
+        self.winA.show()
+
+if __name__ == '__main__':
+    app = QApplication([])
+    widget = windowMain()
+
+    widget.show()
+    app.exec_()
+```
+
+#### PySide Main Window with widgets and Layouts
 ```Python
 from PySide.QtGui import *
 
