@@ -921,7 +921,7 @@ class windowMain(QMainWindow):
         self.LAY_MAIN = QVBoxLayout(self.widget) # Create layout for Window
 
         # CREATE MAIN WIDGETS
-        self.label_A = QLabel('Enter text and press OK button')
+        self.label_A = QLabel('Enter text and press ANY button')
         self.input_A = QLineEdit()
         self.button_A = QPushButton('WIN')
         self.LAY_MAIN.addWidget(self.label_A)
