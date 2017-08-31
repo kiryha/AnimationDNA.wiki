@@ -916,43 +916,62 @@ class windowMain(QMainWindow):
         self.setCentralWidget(self.widget) # Set QWidget as main widget of windowMain
         self.setWindowTitle('TEMPLATE')
         self.resize(200,100) # Resize Main Window
-        # Create layout
-        self.lay = QVBoxLayout()
-        self.widget.setLayout(self.lay)
-        # CREATE WIDGETS
-        #Create Menu bar
+        # Create MAIN layout
+        self.LAY_MAIN = QVBoxLayout(self.widget)
+
+        # CREATE TOP BLOCK
+        # Create vertical TOP layout
+        self.layout_A = QVBoxLayout()
+        # Create widgets for the TOP layout
+        self.label_A = QLabel('Enter text and press OK button')
+        self.input_A = QLineEdit()
+        # Add widgets to TOP layout
+        self.layout_A.addWidget(self.label_A)
+        self.layout_A.addWidget(self.input_A)
+        # Add TOP layout to MAIN LAYOUT
+        self.LAY_MAIN.addLayout(self.layout_A)
+
+        # CREATE BOTTOM BLOCK
+        # Create horizontal BOTTOM layout
+        self.layout_B = QHBoxLayout()
+        # Create widgets for the BOTTOM layout
+        self.button_A = QPushButton('OK')
+        self.button_B = QPushButton('CANCEL')
+        # Add widgets to BOTTOM layout
+        self.layout_B.addWidget(self.button_A)
+        self.layout_B.addWidget(self.button_B)
+        # Add BOTTOM layout to MAIN LAYOUT
+        self.LAY_MAIN.addLayout(self.layout_B)
+
+        # CREATE MENU BAR
+        # Create menu bar widgets
         self.menu_bar = QMenuBar()
         self.setMenuBar(self.menu_bar)
         self.menu_A = QMenu('Menu')
         self.action_A = QAction('Run Action', self)
-        # Create window widgets
-        self.label_A = QLabel('Enter text and press the button')
-        self.input_A = QLineEdit()
-        self.button_A = QPushButton('PRESS ME')
-        # Status Bar
-        self.status_bar = QStatusBar()
-        self.setStatusBar(self.status_bar)
-
-        # Add widgets to layout
+        # Add menu widgets to MENU
         self.menu_bar.addMenu(self.menu_A)
         self.menu_A.addAction(self.action_A)
 
-        self.lay.addWidget(self.label_A)
-        self.lay.addWidget(self.input_A)
-        self.lay.addWidget(self.button_A)
+        # CREATE STATUS BAR
+        self.status_bar = QStatusBar()
+        self.setStatusBar(self.status_bar)
 
-        # Connect functions
+        # CONNECT FUNCTIONS
         self.action_A.triggered.connect(self.function_A)
         self.button_A.clicked.connect(self.function_B)
+        self.button_B.clicked.connect(self.close)
 
-    # CREATE WINDOW FUNCTIONS
+    # CREATE FUNCTIONS
     def function_A(self):
-        message = '>> HELLO, WORLD!'
+        input = self.input_A.text()
+        message = '>> HELLO, {}!'.format(input.upper())
         self.status_bar.showMessage(message)
 
     def function_B(self):
         input = self.input_A.text()
-        self.status_bar.showMessage('>> PRESSED: {}'.format(input))
+        self.status_bar.showMessage('>> ENTERED: {}'.format(input))
+
 
 if __name__ == '__main__':
     app = QApplication([])
