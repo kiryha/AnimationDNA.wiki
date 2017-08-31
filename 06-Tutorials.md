@@ -911,13 +911,12 @@ from PySide.QtGui import *
 class windowMain(QMainWindow):
     def __init__(self):
         super(windowMain, self).__init__()
-        # Add Window widget to a Main Window
-        self.widget = QWidget(self)
-        self.setCentralWidget(self.widget) # Set QWidget as main widget of windowMain
-        self.setWindowTitle('TEMPLATE')
+        # CREATE MAIN WINDOW
+        self.widget = QWidget(self) # Add Window widget to a Main Window
+        self.setCentralWidget(self.widget) # Set Window widget as main widget of windowMain
+        self.setWindowTitle('TEMPLATE') # Title Main window
         self.resize(200,100) # Resize Main Window
-        # Create MAIN layout
-        self.LAY_MAIN = QVBoxLayout(self.widget)
+        self.LAY_MAIN = QVBoxLayout(self.widget) # Create MAIN layout
 
         # CREATE TOP BLOCK
         # Create vertical TOP layout
