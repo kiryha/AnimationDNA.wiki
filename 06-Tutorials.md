@@ -1143,9 +1143,7 @@ class subTool_A(QWidget, UI_subTool_A):
         self.setupUi(self)
         self.label_A.setText(input)
 
-    # RUN A TOOL
-
-# RUN TOOL
+# RUN THE TOOL
 if __name__ == '__main__':
     app = QApplication([])
     tool = toolkit_MAIN()
