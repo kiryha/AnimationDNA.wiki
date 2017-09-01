@@ -208,8 +208,25 @@ ATTRIBUTE - variable bound to an instance of a class
 Also, a CLASS can be defined as a new custom type (string, float, int etc) in Python.  
 Also, OBJECT can be defined as a sum of some `data` and `code`, manipulating this data. Encapsulation is a mechanism for joining(summing) data and code.
 
-You can call class directly, or create an instance of a class. Attribute can be **instance attribute** (create an instance of a class) or **class attribute** (direct call). A `class attribute` (static variable) defined in a class without `self.` parameter. Refer to a static variable **inside a class** should be done within a `self.`
+You can call class directly, or create an instance of a class. Attribute can be **instance attribute** (create an instance of a class) or **class attribute** (direct call). A **class attribute** (static variable) defined in a class outside of any function and without `self.` parameter. Refer to a static variable **inside a class** should be done within a `self.`
+```Python
+class ClassName:
+    classAttribute = 'STATIC'
+    def __init__(self):
+        self.instanceAttribute = 'INSTANSE'
+```
 
+Direct call:  
+```Python
+ClassName.classAttribute
+```
+Instance call:  
+```Python
+instance = ClassName()
+instance.instanceAttribute
+```
+
+Class call sugar syntax
 ```Python
 from pythonFile import classA
 instance = classA()
