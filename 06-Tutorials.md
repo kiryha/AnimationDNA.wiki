@@ -897,7 +897,7 @@ set NEW_NAME=%DIR%%FILENAME%.py
 
 CALL C:\Python27\Scripts\pyside-uic.exe %FILE% -o %NEW_NAME%
 ```
-Drag and drop PySide interface `*.ui` file on the `*.bat` file to compile  UI file.
+Drag and drop QT Designer `*.ui` file on the `*.bat` file to compile Python UI file.
 
 #### Base PySide Window widget
 ```Python
