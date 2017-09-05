@@ -889,7 +889,7 @@ Run command prompt, enter: `pip install PySide`
 
 #### Compile QT Designer UI file
 Create `*.bat` file:
-```Python
+```C++
 set FILE=%1
 set DIR=%~dp$PATH:1
 set FILENAME=%~n1
@@ -897,7 +897,7 @@ set NEW_NAME=%DIR%%FILENAME%.py
 
 CALL C:\Python27\Scripts\pyside-uic.exe %FILE% -o %NEW_NAME%
 ```
-Drag and drop *.ui file on the *.bat file to compile PySide interface from QT Designer UI file.
+Drag and drop PySide interface `*.ui` file on the `*.bat` file to compile  UI file.
 
 #### Base PySide Window widget
 ```Python
