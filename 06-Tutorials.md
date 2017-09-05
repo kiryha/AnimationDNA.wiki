@@ -1229,7 +1229,52 @@ if __name__ == '__main__':
     widget.show()
     app.exec_()
 ```
+#### Drag and drop basic setup
+```Python
+# Drag and drop events
 
+from PySide.QtGui import *
+from PySide.QtCore import *
+
+class window_DD(QListWidget):
+    def __init__(self):
+        super(window_DD, self).__init__()
+        self.setWindowFlags(Qt.WindowStaysOnTopHint) # Always on top
+        self.setDragDropMode(QAbstractItemView.DropOnly) # Turn on DROP
+
+    # Create proc for drag events (dropEvent + dragEnterEvent + dragMoveEvent)
+    # Names fo procedures should be exactly like this
+    def dropEvent(self, event):
+        mimedata = event.mimeData() # Get drag content
+        if mimedata.hasUrls(): # Check if content is FILES
+            print 'DROP'
+            for i in mimedata.urls():
+                print i.toLocalFile()
+
+    def dragEnterEvent(self, event):
+        mimedata = event.mimeData() # Get drag content
+        if mimedata.hasUrls(): # Accept event only if user drag FILES
+            event.accept()
+            print 'ENTER'
+        else:
+            event.ignore()
+
+    def dragMoveEvent(self, event):
+        mimedata = event.mimeData() # Get drag content
+        if mimedata.hasUrls(): # Accept event only if user drag FILES
+            event.accept()
+            print 'MOVE'
+        else:
+            event.ignore()
+
+
+if __name__ == '__main__':
+    app = QApplication([])
+    widget = window_DD()
+
+    widget.show()
+    app.exec_()
+```
 
 ## Arnold rendering techniques
 #### Arnold linear workflow for Maya 2016 ext 2 (2016.5)
