@@ -887,6 +887,18 @@ Possible to run example code in default Python enviroment (you will need to inst
 #### Install PySide
 Run command prompt, enter: `pip install PySide`
 
+#### Compile QT Designer UI file
+Create `*.bat` file:
+```Python
+set FILE=%1
+set DIR=%~dp$PATH:1
+set FILENAME=%~n1
+set NEW_NAME=%DIR%%FILENAME%.py
+
+CALL C:\Python27\Scripts\pyside-uic.exe %FILE% -o %NEW_NAME%
+```
+Drag and drop *.ui file on the *.bat file to compile PySide interface from QT Designer UI file.
+
 #### Base PySide Window widget
 ```Python
 from PySide.QtGui import *
