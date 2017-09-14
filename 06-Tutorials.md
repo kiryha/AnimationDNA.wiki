@@ -838,6 +838,29 @@ listUsersNew = listUsersOld + listUsersAdd
 dataUpdate = {'code': 'GROUP_ART', 'users': listUsersNew } 
 grpUpdate = sg.update('Group',  grpCreate['id'], dataUpdate)
 ```
+##### Run python scripts from Shotgun interface
+To execute custom Python script from local drive in Shotgun:
+* Create [Custom Menu Item](https://support.shotgunsoftware.com/hc/en-us/articles/219031318-Creating-custom-Action-Menu-Items) in Shotgun. Set URL `http://127.0.0.1:5000/runScript`
+* Create Python script with nesessary UI and functionality myScript.py:
+```Python
+def run():
+    print 'Hello, World!'
+```
+
+* Create and run python script (pip install flask for that):
+```Python
+from flask import Flask
+import myScript
+
+app = Flask(__name__)
+
+@app.route("/runScript", methods=['POST', 'GET'])
+def createProjectRun():
+    myScript.run()
+
+if __name__ == '__main__':
+    app.run()
+```
 
 ## Python for Nuke
 #### Import python nuke module:
