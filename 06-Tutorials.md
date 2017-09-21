@@ -838,6 +838,22 @@ listUsersNew = listUsersOld + listUsersAdd
 dataUpdate = {'code': 'GROUP_ART', 'users': listUsersNew } 
 grpUpdate = sg.update('Group',  grpCreate['id'], dataUpdate)
 ```
+
+#### Add thumbnail and billboard image to a shotgun project
+```Python
+def addImages(project):
+    '''
+    Upload and set Thumbnail and Billboard images to the project
+    '''
+    imageBillboard = 'C:/images/billboard.jpg'
+    imageThumbnail = 'C:/images/thumb.jpg'
+
+    sg.upload_thumbnail('Project', project['id'], imageThumbnail)  # Add Thumbnail
+    sg.upload("Project", project['id'], imageBillboard, field_name='billboard')  # Upload billboard
+    billboard = sg.find_one("Project", [['id', 'is', project['id']]], ['billboard'])  # Get billboard data
+    sg.update("Project", project['id'], {"billboard": billboard['billboard']})  # Set billboard image
+```
+
 ##### Run python scripts from Shotgun interface
 To execute custom Python script from local drive in Shotgun:
 * Create [Custom Menu Item](https://support.shotgunsoftware.com/hc/en-us/articles/219031318-Creating-custom-Action-Menu-Items) in Shotgun. Set Name = `Script` URL = `http://127.0.0.1:5000/runScript`
