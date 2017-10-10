@@ -847,11 +847,15 @@ def addImages(project):
     '''
     imageBillboard = 'C:/images/billboard.jpg'
     imageThumbnail = 'C:/images/thumb.jpg'
+    # Add Thumbnail
+    sg.upload_thumbnail('Project', project['id'], imageThumbnail)
+    # Upload billboard
+    sg.upload("Project", project['id'], imageBillboard, field_name='billboard')
+    # Get billboard data
+    billboard = sg.find_one("Project", [['id', 'is', project['id']]], ['billboard'])
+    # Set billboard image
+    sg.update("Project", project['id'], {"billboard": billboard['billboard']})
 
-    sg.upload_thumbnail('Project', project['id'], imageThumbnail)  # Add Thumbnail
-    sg.upload("Project", project['id'], imageBillboard, field_name='billboard')  # Upload billboard
-    billboard = sg.find_one("Project", [['id', 'is', project['id']]], ['billboard'])  # Get billboard data
-    sg.update("Project", project['id'], {"billboard": billboard['billboard']})  # Set billboard image
 ```
 
 #### Run custom python scripts from Shotgun interface
