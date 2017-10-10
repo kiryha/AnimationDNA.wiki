@@ -863,13 +863,10 @@ You can create your own Python scripts(packages) and execute them from Shotgun w
 * Python script (or package) to produce required actions with SG data or project files.
 
 ###### Shotgun Python API
-Download an place Shotgun Python API on your HDD: ``C:\sgAPI``
+Download an place Shotgun Python API on your HDD: ``C:/shotgunAPI``
 
 ###### Action Menu Items
-There are two types of AMI you can create: HTTP URLs and Custom protocol handlers. We use custom protocols to run a custom script.
-
-Custom protocols.  
-A more advanced implementation of custom AMIs involves setting up a [custom protocol handler](https://stackoverflow.com/questions/80650/how-do-i-register-a-custom-url-protocol-in-windows). Custom browser protocol is a link between a browser and application (python script).
+There are two types of AMI you can create: HTTP URLs and Custom protocol handlers. We use [custom protocol handler](https://stackoverflow.com/questions/80650/how-do-i-register-a-custom-url-protocol-in-windows) to run a custom script. Custom browser protocol is a link between a browser and application (python script).
 
 Create **Action Menu Items** for you script: SG Menu > [ + ] > Action Menu Item. Title = My Action, URL = shotgun://myAction
 
