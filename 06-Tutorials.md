@@ -855,29 +855,40 @@ def addImages(project):
 ```
 
 ##### Run python scripts from Shotgun interface
-To execute custom Python script from local drive in Shotgun:
-* Create [Custom Menu Item](https://support.shotgunsoftware.com/hc/en-us/articles/219031318-Creating-custom-Action-Menu-Items) in Shotgun. Set Name = `Script` URL = `http://127.0.0.1:5000/runScript`
-* Create Python script with nesessary UI and functionality myScript.py:
+You can create your own Python scripts(packages) and execute them from Shotgun web interface. Necessary components to create and run Custom Scripts from Shotgun are:
+
+* [Shotgun Python API](https://github.com/shotgunsoftware/python-api). Allow python scripts communicate with Shotgun database  
+* [Action Menu Item](https://support.shotgunsoftware.com/hc/en-us/articles/219031318-Creating-custom-Action-Menu-Items) in Shotgun (AMI) to run custom scripts from Shotgun dashboard.
+* Windows registry key to setup path to the script which will handle AMI calls.  
+* Python script (or package) to produce required actions with SG data or project files.
+
+###### Shotgun Python API
+Download an place Shotgun Python API on your HDD: ``C:\sgAPI``
+
+###### Action Menu Items
+There are two types of AMI you can create: HTTP URLs and Custom protocol handlers. We use custom protocols to run a custom script.
+
+Custom protocols.  
+A more advanced implementation of custom AMIs involves setting up a [custom protocol handler](https://stackoverflow.com/questions/80650/how-do-i-register-a-custom-url-protocol-in-windows). Custom browser protocol is a link between a browser and application (python script).
+
+Create **Action Menu Items** for you script: SG Menu > [ + ] > Action Menu Item. Title = My Action, URL = shotgun//myAction
+
+###### Registry key
+To register a protocol in Windows we need to create a registry key. It will handle **Action Menu Item** requests:
+
+* Run Registry Editor: [ WIN ] > regedit
+* In HKEY_CLASSES_ROOT right-click > New > Key. Name = shotgun
+* Setup shotgun registry key (add %1 after myAction.py to pass an arguments from AMI):
+
 ```Python
-def run():
-    print 'Hello, World!'
+[HKEY_CLASSES_ROOT\shotgun]
+(Default)= URL:shotgun Protocol
+URL Protocol =
+[HKEY_CLASSES_ROOT\shotgun\shell]
+[HKEY_CLASSES_ROOT\shotgun\shell\open]
+[HKEY_CLASSES_ROOT\shotgun\shell\open\command]
+(Default) = C:\Python27\python D:\PIPE\myAction.py %1
 ```
-
-* Create and run python script (pip install flask for that):
-```Python
-from flask import Flask
-import myScript
-
-app = Flask(__name__)
-
-@app.route("/runScript", methods=['POST', 'GET'])
-def createProjectRun():
-    myScript.run()
-
-if __name__ == '__main__':
-    app.run()
-```
-Now you can run myScript.py with a `Script` Custom Menu Item in Shotgun
 
 ## Python for Nuke
 #### Import python nuke module:
