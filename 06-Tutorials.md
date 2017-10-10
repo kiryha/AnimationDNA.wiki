@@ -871,7 +871,7 @@ There are two types of AMI you can create: HTTP URLs and Custom protocol handler
 Custom protocols.  
 A more advanced implementation of custom AMIs involves setting up a [custom protocol handler](https://stackoverflow.com/questions/80650/how-do-i-register-a-custom-url-protocol-in-windows). Custom browser protocol is a link between a browser and application (python script).
 
-Create **Action Menu Items** for you script: SG Menu > [ + ] > Action Menu Item. Title = My Action, URL = shotgun//myAction
+Create **Action Menu Items** for you script: SG Menu > [ + ] > Action Menu Item. Title = My Action, URL = shotgun://myAction
 
 ###### Registry key
 To register a protocol in Windows we need to create a registry key. It will handle **Action Menu Item** requests:
@@ -880,7 +880,7 @@ To register a protocol in Windows we need to create a registry key. It will hand
 * In HKEY_CLASSES_ROOT right-click > New > Key. Name = shotgun
 * Setup shotgun registry key (add %1 after myAction.py to pass an arguments from AMI):
 
-```Python
+```C
 [HKEY_CLASSES_ROOT\shotgun]
 (Default)= URL:shotgun Protocol
 URL Protocol =
@@ -888,6 +888,34 @@ URL Protocol =
 [HKEY_CLASSES_ROOT\shotgun\shell\open]
 [HKEY_CLASSES_ROOT\shotgun\shell\open\command]
 (Default) = C:\Python27\python D:\PIPE\myAction.py %1
+```
+
+Now right-click on any Shotgun entity and select **My Action**, myAction.py should run.
+
+When you run the script from Shotgun, some data is passed to this script as an argument. To catch and sort this data into dictionary run in your script:
+
+```Python
+arguments = sys.argv[1:] # Get arguments from AMI
+
+def urlParse(arguments):
+    # Build a dictionary of arguments parsed to this script from Shotgun
+    protocol, fullPath = arguments[0].split(":", 1)
+    path, fullArgs = fullPath.split("?", 1)
+    action = path.strip("/")
+    params = urlparse.parse_qs(fullArgs)
+    # print pprint.pformat((action, params))
+    return action, params
+
+action, params = urlParse(arguments)
+# In this case, action = "myAction"
+```
+
+You can create any number of AMIs with different URLs, catch them (action variable) and run different scripts with the same registry key.
+
+```python
+if action == "myAction"
+    import myScript as script
+    script.run()
 ```
 
 ## Python for Nuke
