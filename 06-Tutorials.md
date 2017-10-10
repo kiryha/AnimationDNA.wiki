@@ -854,7 +854,7 @@ def addImages(project):
     sg.update("Project", project['id'], {"billboard": billboard['billboard']})  # Set billboard image
 ```
 
-##### Run custom python scripts from Shotgun interface
+#### Run custom python scripts from Shotgun interface
 You can create your own Python scripts(packages) and execute them from Shotgun web interface. Necessary components to create and run Custom Scripts from Shotgun are:
 
 * [Shotgun Python API](https://github.com/shotgunsoftware/python-api). Allow python scripts communicate with Shotgun database  
