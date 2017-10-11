@@ -890,6 +890,7 @@ URL Protocol =
 [HKEY_CLASSES_ROOT\shotgun\shell\open\command]
 (Default) = C:\Python27\python D:\PIPE\myAction.py %1
 ```
+Save this code in text file as myAction.key and run — it will create window registry key.
 
 Now right-click on any Shotgun entity and select **My Action**, myAction.py should run.
 
