@@ -980,6 +980,28 @@ CALL C:\Python27\Scripts\pyside-uic.exe %FILE% -o %NEW_NAME%
 ```
 Drag and drop QT Designer `*.ui` file on the `*.bat` file to compile Python UI file.
 
+#### PySide Ctr + Shift button click
+```Python
+from PySide.QtGui import *
+from PySide.QtCore import *
+
+class ABC(QWidget, ui.Ui_UI):
+    def __init__(self):
+        super (ABC, self).__init__()
+        self.setupUi(self)
+
+        self.BUTTON.clicked.connect(self.handleClick)
+
+    def handleClick(self):
+        modifier = QApplication.keyboardModifiers()
+        if modifier == Qt.ShiftModifier:
+            print 'Button Pressed with SHIFT'
+        elif modifier == (Qt.ControlModifier | Qt.ShiftModifier):
+            print 'Button Pressed with Ctr + SHIFT'
+        else: # Click
+            print 'Button Pressed'
+```
+
 #### Base PySide Window widget
 ```Python
 from PySide.QtGui import *
