@@ -243,7 +243,7 @@ Considering you have Python in place, to install Sphinx you need to get **PIP** 
 * Run cmd and execute: `python get-pip.py`  
 * Add pip path to a system environment variables: `PATH = c:/Python27/scripts`  
 * Install Shinx: `pip install Sphinx`  
-* Install sphinx_rtd_theme: `pip install sphinx_rtd_theme`. It will define the style of html similar to (Ftrack API)[http://ftrack-python-api.rtd.ftrack.com/en/0.16.0/].  
+* Install sphinx_rtd_theme: `pip install sphinx_rtd_theme`. It will define the style of html similar to [Ftrack API](http://ftrack-python-api.rtd.ftrack.com/en/0.16.0/).  
 
 ##### Create Shinx project
 Each documentation is a separate Sphinx project.
