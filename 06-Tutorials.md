@@ -234,6 +234,37 @@ instance = classA()
 # instance.methodA() == classA.metodA(instance)
 ```
 
+#### Creating documentation with Sphinx
+Even the simplest tools require at least some sort of guidelines for the final users. There are plenty of options for creating technical documentation for your packages (like this GitHub wiki, for example). Another great option is [Sphinx tool](http://www.sphinx-doc.org/en/stable/), which allows creating an HTML site with the desired structure. In general, the workflow is: first you build your wiki in the *.rst file format as a Sphinx project, then you compile it with Sphinx to *.html. You can distribute compiled HTML as an offline package, upload on the web server or create PDF document from it.
+
+##### Install Sphinx
+Considering you have Python in place, to install Sphinx you need to get **PIP** first:
+* Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py)  
+* Run cmd and execute: `python get-pip.py`  
+* Add pip path to a system environment variables: `PATH = c:/Python27/scripts`  
+* Install Shinx: `pip install Sphinx`  
+* Install sphinx_rtd_theme: `pip install sphinx_rtd_theme`. It will define the style of html similar to (Ftrack API)[http://ftrack-python-api.rtd.ftrack.com/en/0.16.0/].  
+
+##### Create Shinx project
+Each documentation is a separate Sphinx project.
+
+* Run in cmd: `sphinx-quickstart` and follow instructions.  
+* Enter as a `project root` folder where you would like to create and keep the source files for documentation, e.g. `D:/DOCS/AnimationDNA/sphinx/`  
+* Edit **conf.py** file in `D:/DOCS/AnimationDNA/sphinx/source`: replace `html_theme = 'alabaster'` line with:
+
+```Python
+import sphinx_rtd_theme
+html_theme = "sphinx_rtd_theme"
+html_theme_path = [sphinx_rtd_theme.get_html_theme_path()]
+```
+
+##### Compile Sphinx documentation
+To build .html documentation from .rst source run command line from `D:/DOCS/AnimationDNA/sphinx/` and enter:
+
+```Python
+sphinx-build -b html D:/DOCS/AnimationDNA/sphinx/ <path to HTML help folder>
+```
+
 ### Programming practice
 Here you will find procedures for most common tasks in Maya.
 
