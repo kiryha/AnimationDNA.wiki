@@ -12,6 +12,7 @@
 * [Tutorials](06-Tutorials)
   - [Quick Start](01-Quick-start)
   - [PyMel](06-Tutorials#programming-with-python-for-artists)
+  - [Documenting tools](06-Tutorials#creating-documentation-with-sphinx)
   - [PyNuke](06-Tutorials#python-for-nuke)
   - [Ftrack API](06-Tutorials#ftrack-examples)
   - [Shotgun API](06-Tutorials#shotgun-examples)
