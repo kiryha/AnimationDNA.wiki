@@ -239,7 +239,7 @@ Even the simplest tools require at least some sort of guidelines for the final u
 
 ##### Install Sphinx
 Considering you have Python in place, to install Sphinx you need to get **PIP** first:
-* Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py)  
+* Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py), place in Python folder, e.g `C:/Python27/` 
 * Run cmd and execute: `python get-pip.py`  
 * Add pip path to a system environment variables: `PATH = c:/Python27/scripts`  
 * Install Shinx: `pip install Sphinx`  
