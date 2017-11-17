@@ -1576,6 +1576,7 @@ After `Scatter` before `Copy to Points` nodes add `Attribute VOP`. In `Attribute
 
 #### Randomize copies with VOP (rot)
 Download [houdini file](https://drive.google.com/open?id=0B08-uC9HedKCZmttV1lnREo3dFE)
+
 [![](https://lh3.googleusercontent.com/PKrZU43aOLGyBWAV1RaiHLjQdlbqbqlk2Ken7LYR2MICGwoo0r2FxDMuRcqgB_SGBgn1EuIV405DoUoll2rnh0ww8MGXI5TaTQtR0DBMiYeHCkE_ClVRqO8JD5CItp0ywwA_YVZ82IWBRtd_qTLnylM_n3qYSmIVHGBLy8H4z6IZPPpnX8bdjhzxzykqXHkr_fKrC27qfkdfIKL0Hy6Eop8DpuJdHWLYmII9q9JH8Bgt54COo6TaPY_9feHml4c2cWQEC66L45UJNLRgT-EpbQCFlXn1I_Qs7UEOLfooBl634HxGcHy9a_KEOFj0dFLcd2ytGy13Lki1l9jPQvihbM1gSx8-MBvulQOCZdlU-ifS4y8TyoWzDURt79Us8j09WxajoqD3NJgfyh3t16UAdrtX4Y8dZWpczq4bph2Ms6IQdMw6rSZO9wUjcc_GQs05YHYmD8clEOFe796iOK1JZnG6Hav6mPseUyVk2qptKPE3aeInNcMRFvU28rxpAN6oR57xEKG8Sp_j2FkQJlxfW_GtjT5HhfEZYov9JamOOkaDhpjJBd-fc_bOpybUPZo4UgKMAYB4pWhphx3ernE-PTVKDEbZEheEXEyeCbGcjw=w1920-h820-no)
 
 
