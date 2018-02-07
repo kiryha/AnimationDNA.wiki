@@ -1611,5 +1611,16 @@ foreach (int pnt;  nearpnts){
         }
     } 
 ```
+
+#### VEX Rotate with @orient
+```c
+float rotate_Y = chf('rotate_Y'); 
+
+v@N; 
+v@up = {0,1,0}; 
+p@orient = set(0,rotate_Y,0,1);
+```
+Download [houdini file](https://drive.google.com/open?id=1noAA4z1-tBeOfty7rbkoic1cR5xDO6wT)
+
 ## Glossary
 Advection — movement of fields (e.g dencity or tempreture) along velocity vectors
