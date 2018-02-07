@@ -1640,7 +1640,7 @@ for (int i=0; i<segments; i++){
     angle += step;
 }
 ```
-Download [houdini file](https://drive.google.com/open?id=1noAA4z1-tBeOfty7rbkoic1cR5xDO6wT) with phyllotaxis, spirals and circle.
+Download [houdini file](https://drive.google.com/open?id=1c0ZNDunZ6XQF-k1uTYNqnC34SQFCYbgG) with phyllotaxis, spirals and circle.
 
 ## Glossary
-Advection — movement of fields (e.g dencity or tempreture) along velocity vectors
+Advection — movement of fields (e.g density or temperature) along velocity vectors
