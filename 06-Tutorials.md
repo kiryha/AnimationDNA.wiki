@@ -1612,7 +1612,7 @@ foreach (int pnt;  nearpnts){
     } 
 ```
 
-#### VEX Rotate with @orient
+##### VEX Rotate with @orient
 ```c
 float rotate_Y = chf('rotate_Y'); 
 
@@ -1621,6 +1621,26 @@ v@up = {0,1,0};
 p@orient = set(0,rotate_Y,0,1);
 ```
 Download [houdini file](https://drive.google.com/open?id=1noAA4z1-tBeOfty7rbkoic1cR5xDO6wT)
+
+##### VEX circle
+```c
+int segments = chi('number_of_points');
+float radius = chf('radius');
+float step = 2*3.1415/segments; // 2Pi devided by number of points. Angle of one segments in radians
+float angle = 0;
+vector pos = {0,0,0};
+    
+for (int i=0; i<segments; i++){
+
+    //polar to cartesian
+    pos.x = cos(angle)*radius;
+    pos.z = sin(angle)*radius;
+    
+    addpoint(geoself(), pos);
+    angle += step;
+}
+```
+Download [houdini file](https://drive.google.com/open?id=1noAA4z1-tBeOfty7rbkoic1cR5xDO6wT) with phyllotaxis, spirals and circle.
 
 ## Glossary
 Advection — movement of fields (e.g dencity or tempreture) along velocity vectors
