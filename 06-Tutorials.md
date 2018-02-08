@@ -7,7 +7,7 @@ First step in Animation DNA learning is [Quick start](01-Quick-start) tutorial
 ## Programming with Python for artists
 If you think that you have an artistic brain and developing is beyond your possibilities, believe me, you're just lazy. 
 
-You don't need any unique knowledge or special brain structure. You just need a willingness to code and necessity of practical application of developing(and you defiantly have it if you work in Maya).
+You don't need any unique knowledge or special brain structure. You just need a willingness to code and necessity of practical application of developing (and you defiantly have it if you work in Maya).
 
 Coding could be hard only at the beginning, but the more you will practice the easy it will be for you. And finally, you will realize that coding is also an art
 
