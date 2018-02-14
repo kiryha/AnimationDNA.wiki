@@ -20,6 +20,7 @@
   - [Arnold](06-Tutorials#arnold-rendering-techniques)
   - [Cinematography](06-Tutorials#cinematography)
   - [Houdini](06-Tutorials#houdini)
+  - [Abstract thinking](06-Tutorials#abstract-thinking)
 * [Glossary](04-Glossary)
   - [Terms](04-Glossary#terms)
   - [Codes](04-Glossary#codes)
