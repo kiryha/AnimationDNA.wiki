@@ -29,6 +29,8 @@ _Mask polygons (draw on mesh):_
 - Subtool > Extract to **create a new mesh from mask**.
 
 _Subtool_
+ALT+click on object the viewport - Select subtool
+SHIFT + click on subtool eye icon  - change visibility for all subtools
 
 _Polygroup:_
 Ctrl + Shift > isolate selected polygroup
