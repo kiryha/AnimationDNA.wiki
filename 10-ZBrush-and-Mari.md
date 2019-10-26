@@ -31,6 +31,7 @@ _Mask polygons (draw on mesh):_
 _Subtool_
 ALT+click on object the viewport - Select subtool
 SHIFT + click on subtool eye icon  - change visibility for all subtools
+View only current subtool  - "Solo" button on the right shelf
 
 _Polygroup:_
 Ctrl + Shift > isolate selected polygroup
