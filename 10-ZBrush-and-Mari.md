@@ -28,7 +28,7 @@ _Mask polygons (draw on mesh):_
 - Ctrl + click and drag on free space > Unmask.
 - Subtool > Extract to **create a new mesh from mask**.
 
-_Subtool_
+_Subtool_  
 ALT+click on object the viewport - Select subtool
 SHIFT + click on subtool eye icon  - change visibility for all subtools
 View only current subtool  - "Solo" button on the right shelf
