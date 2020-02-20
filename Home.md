@@ -1,4 +1,4 @@
-![](https://lh3.googleusercontent.com/-yzn5MCjzPaw/Vx9l-bmf1UI/AAAAAAAAFbU/3Lo9EKx7_wMVh3221gDBIKtIlndEgOvbACCo/s700/bannerDNA_home_01.jpg)
+![](https://live.staticflickr.com/65535/49562325548_9fe5cfff59_o.jpg)
 
 ## What is Animation DNA?
 **Animation DNA** is an example project for **Maya > Arnold > Nuke pipeline** which could be used as template for any full CG task — from a single shot to a whole 3D animation feature film.  
