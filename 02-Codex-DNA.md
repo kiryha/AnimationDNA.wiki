@@ -110,7 +110,7 @@ Example asset names: **trsMelony,  trsMelony_D, trsMelony_D_trunk**
 At the end of each procedure, phase or branch, before resulting data is transferred to the next procedure, phase or branch, the control stage should go, in which the data is being checked for FLAWS and ERRORS.
 
 ### Progressive workflow
-![](https://drive.google.com/file/d/15jegbeVFMqy5w4LjdIgLb-H-ZZZppuBB/view?usp=sharing)
+![](https://lh3.googleusercontent.com/_fuYi20YpkyLGCJFRf_Ydj-ZUCGjZsx1sVUGfdJYC2GinmLCc9PqmMEoMidmwML5nnjGJYFoxQHLdh5tm0D8P4sdSa5Q7qAuxed_rLM-b9oEv1cI5NFWkqHVj_s_NR1Em1rl-TVw5xQBgxqHSGRu-V2EJMIxjkqoolQeNuFOw6b5KKNPdFDW5hbhe0npRbjrZDWioigGgwaGQiniUsd-rWFISw-hPOP126V6sj_EVHlcP53hZmUUWJnYxaacF81NcoYIccJvJt9rIGB-eZGM5Z1uyY49ZZTHu7ycMmAbHobf-ULKgEIbrRbbFm27cQIPTN2jMntt4eSvZcmlIKdBK-e-G7B1kblQZ9wlWz2IeNIoCJYJRFu6gYgZCYADEyFmlrKBhTCsj1KARUSg9NIEJuvqxhPa5MkJA6YHt80wH5cOIkerxOP_KHSTSiYM3w0koTweqVtG__idW2caRTJapbHVb8EwMfd91fLQDR7rseEOtB-f2Qa2agnIP7x8NSagqo0k6EAspNx7NKpR_TSh06phkRWG3AIXUAvY0T09XvyQH-Fk-aV5Z6ZdBHuLKgRUT34McMDzETy19Dbhij9KzdzufWbv9-yHiVHpPtljEAxHlr4Y4DfdptM4qQfsIRomt0GYCE_nCXhtQEjbw693Gn-T1Wow3EBDnOaQN2uplPoX1CkTBOF1Ebk=s800)
 Progressive workflow is a method of step by step project execution when your get the rough form of the end step as soon as it possible and than refine stages which are most valuable in overall result according to resources your have. Mathematically it expressed as [Pareto principle](https://en.wikipedia.org/wiki/Pareto_principle): 20% of efforts gives 80% of result. 
 
 Understanding progressive workflow and using it at all stages, from the basic actions till the overall project management can dramatically rise production efficiency.
