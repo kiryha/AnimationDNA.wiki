@@ -1,4 +1,4 @@
-![](https://lh3.googleusercontent.com/-wGO0rrbAXi0/Vx-DTNUE5TI/AAAAAAAAFb0/2gGhdnyoxz4pqy1KVgAQXV-XkDAE6wEegCCo/s700/bannerDNA_home_02.jpg)
+![](https://live.staticflickr.com/65535/49562833636_7e9dc63537_o.jpg)
 
 ## Animation DNA Introduction and general notes.
 To optimize and speed up shots production process, proper system should be developed and implemented. This system calls **PRODUCTION PIPELINE**. Production pipeline consist from a set of rules and tools for every branch, phase, procedure and action. Rules define relations between branches and phases, tools allow to execute actions automatically. The main goals of pipeline are: distribution of work between team members, automatisation of actions and procedures, make workflow flexible to changes.  
@@ -18,8 +18,8 @@ To optimize and speed up shots production process, proper system should be devel
 ## General notes
 [Structuring](#structuring) | [Naming](#naming) | [Quality control](#quality-control)  | [Progressive workflow](#progressive-workflow)
 ### Structuring
-To solve complex task (or operate with a big amount of data) it must be splited into smaller pieces. This process of dividing big amount of data into smaller parts according to a particular model is called structuring and structuring is a basement of organisation.
-![](https://lh3.googleusercontent.com/-6bIw2UeK9hk/VyNSHg04YqI/AAAAAAAAFgI/KLYb-OBJkWw2H4bZc7HsDxg13MzwP-ZLACCo/s640/plantsClassification_01.jpg)
+To solve the complex tasks (or operate with a big amount of data) it must be splited into smaller pieces. This process of dividing big amounts of data into smaller parts according to a particular model is called structuring and structuring is a basement of organization.
+![](https://live.staticflickr.com/65535/49562337658_6b44ab1e72_o.jpg)
 
 #### Structure of film and production
 Structure of film: **FILM >PART> SEQUENCE > SHOT**  
@@ -110,7 +110,7 @@ Example asset names: **trsMelony,  trsMelony_D, trsMelony_D_trunk**
 At the end of each procedure, phase or branch, before resulting data is transferred to the next procedure, phase or branch, the control stage should go, in which the data is being checked for FLAWS and ERRORS.
 
 ### Progressive workflow
-![](https://lh3.googleusercontent.com/-NLfOgprql6A/V0bBAV2cmhI/AAAAAAAAFo8/AgoV0SPmfZkyTZtMzyni-VwYKSsJqtpXQCCo/s800/progressive_02.gif)
+![](https://drive.google.com/file/d/15jegbeVFMqy5w4LjdIgLb-H-ZZZppuBB/view?usp=sharing)
 Progressive workflow is a method of step by step project execution when your get the rough form of the end step as soon as it possible and than refine stages which are most valuable in overall result according to resources your have. Mathematically it expressed as [Pareto principle](https://en.wikipedia.org/wiki/Pareto_principle): 20% of efforts gives 80% of result. 
 
 Understanding progressive workflow and using it at all stages, from the basic actions till the overall project management can dramatically rise production efficiency.
