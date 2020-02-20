@@ -144,7 +144,7 @@ Animation DNA documentation located online:
 
 [Download JSON version of DNA.rar](https://drive.google.com/open?id=0B08-uC9HedKCcXJLT2VqOE9DNnc)
 #### Setup system
-[![](https://lh3.googleusercontent.com/-ASQbgBssrCQ/V0_zYOdLrgI/AAAAAAAAFp8/gJ9SfjvkKuUDpDXDt7oupDUMfdkcB4GrgCCo/s1221/envVariables_01.gif)](https://lh3.googleusercontent.com/-ASQbgBssrCQ/V0_zYOdLrgI/AAAAAAAAFp8/gJ9SfjvkKuUDpDXDt7oupDUMfdkcB4GrgCCo/s1221/envVariables_01.gif)
+[![](https://live.staticflickr.com/65535/49562853436_d2f0f4f903_o.gif)](https://live.staticflickr.com/65535/49562853436_d2f0f4f903_o.gif)
 To run FTrack version of Animation DNA you need setup environment variables for each user in windows system properties. Create new variable and set proper value:
 ```Python
 [FTRACK_SERVER] = https://<userAdress>.ftrackapp.com
@@ -159,7 +159,7 @@ Go to **`<rootProject>/PREP/PIPELINE/`** and run:
 
 Optional you can create shortcuts on runMaya.bat or runNuke.bat on desktop for each project, rename them to a project name and build a representative icons or use [DNA icons](https://github.com/kiryha/AnimationDNA/tree/master/DNA/3D/icons) in `.ico` format.
 
-![](https://lh3.googleusercontent.com/-79aa8Jer7xI/V0Qho_VLZVI/AAAAAAAAFoM/9hZH36ZvEzoyTRGSzJc-ViZ5ZKJmclgxwCCo/s436/DNA_icons_01.jpg)
+![](https://live.staticflickr.com/65535/49562357098_2f06b3596b_o.jpg)
 
 **runMaya.bat** executes runMaya.py – python script which run Maya with settings you need to setup for particular project (environment variables, project settings etc.) and it called **wrapper**.  
 Once Maya opened you should get following messages in the script editor without any error:  
@@ -178,7 +178,7 @@ In a very general overview, VFX department pass from [**story reel**](04-glossar
 **Shot production** stages: animation, lighting- rendering setup, renders 3D process; compose and render 2D process (final VFX images).
 
 Schemes below illustrate shot production in general and VFX pipeline more in details.
-[![](https://lh3.googleusercontent.com/-btZQhX5xAD8/VyNTQ-GbN8I/AAAAAAAAFgc/ps9U9BQyCy8XgONyev1ZzIJMJ97eX3DbwCCo/s1024/ProductionPipeline_03.jpg)](https://lh3.googleusercontent.com/-btZQhX5xAD8/VyNTQ-GbN8I/AAAAAAAAFgc/ps9U9BQyCy8XgONyev1ZzIJMJ97eX3DbwCCo/s1024/ProductionPipeline_03.jpg)
+[![](https://live.staticflickr.com/65535/49562858361_9eac74af8d_o.jpg)](https://live.staticflickr.com/65535/49562858361_9eac74af8d_o.jpg)
 
 #### Asset forms
 Each animated asset exists in **two forms** — RIG and GEO — polygonal geometry with setup and polygonal geometry only. We use RIG assets in animation scenes and GEO assets in rendering scenes.  
@@ -499,7 +499,7 @@ sunflower setup:
 - Geometry form structure of static asset,
 - Standin form structure of static asset
 
-[![](https://lh3.googleusercontent.com/-a9Sm34iqsE4/Vyn4lC3p3TI/AAAAAAAAFiY/RPwOBo1ODvIDLXQ-kOeTK2IVdnYgfAK6gCCo/s859/assetStatic_setup_01.jpg)](https://lh3.googleusercontent.com/-a9Sm34iqsE4/Vyn4lC3p3TI/AAAAAAAAFiY/RPwOBo1ODvIDLXQ-kOeTK2IVdnYgfAK6gCCo/s859/assetStatic_setup_01.jpg)
+[![](https://live.staticflickr.com/65535/49563089537_e12cb4122f_o.jpg)](https://live.staticflickr.com/65535/49563089537_e12cb4122f_o.jpg)
 
 ##### Dynamic assets
 ###### Name and location of dynamic asset
@@ -529,7 +529,7 @@ Display layers:
 * GEOMT — layer with render geometry
 * CTRLS — layer with controls
 
-[![](https://lh3.googleusercontent.com/-NWzPYnqUUFQ/VysdMeVnXiI/AAAAAAAAFi0/ahrvIdHRMcQ8F0cAoHnK9OviIx5IeII0wCCo/s823/assetDynamic_setup_01.jpg)](https://lh3.googleusercontent.com/-NWzPYnqUUFQ/VysdMeVnXiI/AAAAAAAAFi0/ahrvIdHRMcQ8F0cAoHnK9OviIx5IeII0wCCo/s823/assetDynamic_setup_01.jpg)
+[![](https://live.staticflickr.com/65535/49562864656_b2e98e1d72_o.jpg)](https://live.staticflickr.com/65535/49562864656_b2e98e1d72_o.jpg)
 
 Modelling artist:
 * creates render geometry with necessary shading attributes, 
@@ -578,7 +578,7 @@ Geometry with fur node: **`FUR_<characterName>_body`**
 Groom nodes: **`GRM_<partName>`**  
 Display layer: HAIRS
 
-[![](https://lh3.googleusercontent.com/-m7K1mKgq8QQ/Vys48YiTS-I/AAAAAAAAFjE/ESI5AN_xB9QkT0bSiKzlEga7N2pMJgzFQCCo/s1045/assetCharacter_setup_01.jpg)](https://lh3.googleusercontent.com/-m7K1mKgq8QQ/Vys48YiTS-I/AAAAAAAAFjE/ESI5AN_xB9QkT0bSiKzlEga7N2pMJgzFQCCo/s1045/assetCharacter_setup_01.jpg)
+[![](https://live.staticflickr.com/65535/49562868521_916c4565e5_o.jpg)](https://live.staticflickr.com/65535/49562868521_916c4565e5_o.jpg)
 
 ##### Environment assets
 ###### Name and location of environment asset
@@ -657,7 +657,7 @@ The main requirement to the rigging task: correct behavior with ABC caches (pare
 Refer to [look development and rendering](#lLook-development-and-rendering) phase description. 
 
 ### Layout and animation
-[![](https://lh3.googleusercontent.com/-MYWLtXhEiuI/V1GQkAPmHxI/AAAAAAAAFrU/-Y3ivPYGBmQE23crRiRaS5g13gvBJ2wGgCCo/s2048/cine_shotTypes_03.jpg)](https://lh3.googleusercontent.com/-MYWLtXhEiuI/V1GQkAPmHxI/AAAAAAAAFrU/-Y3ivPYGBmQE23crRiRaS5g13gvBJ2wGgCCo/s2048/cine_shotTypes_03.jpg)
+[![](https://live.staticflickr.com/65535/49562372008_3bf649bc7b_o.jpg)](https://live.staticflickr.com/65535/49562372008_3bf649bc7b_o.jpg)
 #### Layout and animation general notes 
 **Layout** — is synergistic cycle between modeling and animation. It is the first step of animation process, where we define and test environment space, cameras, characters basic actions for each shot.
 
@@ -728,7 +728,7 @@ Before exporting animation data scene should be checked:
 Refer to [cinematography tutorials](06-Tutorials#cinematography) for tips and techniques.
 
 ### Look development and rendering
-[![](https://lh3.googleusercontent.com/-4AKcldsBvXk/V1GUdYQFBbI/AAAAAAAAFrg/gE43z5UHrRYhrhmgIgTMVJ8MW1krtNTIgCCo/s2048/bannerDNA_RND_01.jpg)](https://lh3.googleusercontent.com/-4AKcldsBvXk/V1GUdYQFBbI/AAAAAAAAFrg/gE43z5UHrRYhrhmgIgTMVJ8MW1krtNTIgCCo/s2048/bannerDNA_RND_01.jpg)
+[![](https://live.staticflickr.com/65535/49563101152_0f7dea98a6_o.jpg)](https://live.staticflickr.com/65535/49563101152_0f7dea98a6_o.jpg)
 #### Look development and rendering general notes
 **Rendering**, by general definition, is a conversion of vector data to a raster images.  
 In terms of pipeline organization, rendering shots its last phase 3D branch, where data from all 3D departments assembles in one scene for each shot and outputted as a sequence of EXR files to be transferred to the compositing department.
@@ -845,7 +845,7 @@ Then rendering artist could create and setup rendering scene for each shot of th
 * Create job in deadline monitor
 
 Rendering pipeline scheme.
-[![](https://lh3.googleusercontent.com/-FYS6r3dyExY/VyNSSf2jFQI/AAAAAAAAFgM/k-xzdumIkWMU85VIW2JntRxihLxWrYvFwCCo/s1192/DNA_RenderingPipeline_02.jpg)](https://lh3.googleusercontent.com/-FYS6r3dyExY/VyNSSf2jFQI/AAAAAAAAFgM/k-xzdumIkWMU85VIW2JntRxihLxWrYvFwCCo/s1192/DNA_RenderingPipeline_02.jpg)
+[![](https://live.staticflickr.com/65535/49562376893_832ff0ee12_o.jpg)](https://live.staticflickr.com/65535/49562376893_832ff0ee12_o.jpg)
 
 #### Prepare assets for rendering.
 Rendering starts from modeling.  
@@ -993,7 +993,7 @@ Importing camera to scene with FX could be done with **IMPORT CAMERA** button of
 
 
 ## 2D branch 
-![](https://lh3.googleusercontent.com/-Bfzzqvge36Q/Vyt8MdzBkjI/AAAAAAAAFjo/8QX4nfS3Y4QRy1k0znOrLnKUzUFdfuU1gCCo/s1280/DNA_E010_S010_001.jpg)
+![](https://live.staticflickr.com/65535/49563106337_a92dd59d00_o.jpg)
 [2D overview](#2d-branch-general-notes) | [Procedure](#compositing-procedure) | [Output](#output-from-2d-branch)
 ### 2D branch general notes
 2D (compositing) branch is last stage of VFX segment where all shots gets their final look before being graded.
@@ -1035,7 +1035,7 @@ Rendered shots from RENDER_2D for ART department:
 **DPX** = 10 bit Cineon colorspace
 
 ## Art 
-![](https://lh3.googleusercontent.com/-Eq-AI4bcdGs/V5i9U-TVW_I/AAAAAAAAFyc/J_dn72RuabcNrcdxucXWLAab_DS1EzeswCCo/s2048/bannerDNA_ART_02.jpg)
+![](https://live.staticflickr.com/65535/49563108652_d7df4e3ac4_o.jpg)
 ### Art general notes
 ART root folder is: **`<rootProject>/PREP/ART/`**  
 Concept art for assets: **`<rootProject>/PREP/ART/ASSETS/`**  
