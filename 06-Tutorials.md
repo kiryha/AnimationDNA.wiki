@@ -1,4 +1,4 @@
-![](https://lh3.googleusercontent.com/-90kNXCym1kQ/VznLmU-hxOI/AAAAAAAAFno/0pT_n7X5Q90a7Fv0BCA-ky-NfB67H20jQCCo/s700/bannerDNA_tut_01.jpg)
+![](https://live.staticflickr.com/65535/49566919581_f997b9e9fc_o.jpg)
 # Tutorials
 In this section located techniques, tips and tricks which are not related to Animation DNA directly.  
 First step in Animation DNA learning is [Quick start](01-Quick-start) tutorial  
@@ -1419,13 +1419,13 @@ We can use [tokens](https://support.solidangle.com/display/AFMUG/Tokens) to set 
 
 Great example of using tokens is  [Multitexture material](#multitexture-material)
 
-[![](http://4.bp.blogspot.com/-8kVvlGXNhvA/UydifSkz2xI/AAAAAAAAEgU/ILczrfAPS1c/s1600/shapeShading.gif)](http://4.bp.blogspot.com/-8kVvlGXNhvA/UydifSkz2xI/AAAAAAAAEgU/ILczrfAPS1c/s1600/shapeShading.gif)
+[![](https://live.staticflickr.com/65535/49567155447_614c5d64df_o.gif)](https://live.staticflickr.com/65535/49567155447_614c5d64df_o.gif)
 
 
 #### Multitexture material
 You can reduce the number of shaders in the scene and speed up look development with one material and individual textures on each object. With such setup, object shapes share the same material but have their own textures. 
 
-[![](http://3.bp.blogspot.com/-a6Z3LOGF1k8/Uvz7CiVdKFI/AAAAAAAAEZo/o2JYAj8AJ3s/s1600/aiMultitexture.gif)](http://3.bp.blogspot.com/-a6Z3LOGF1k8/Uvz7CiVdKFI/AAAAAAAAEZo/o2JYAj8AJ3s/s1600/aiMultitexture.gif)
+[![](https://live.staticflickr.com/65535/49567158597_a8fa366b43_o.gif)](https://live.staticflickr.com/65535/49567158597_a8fa366b43_o.gif)
 Method:
 - Create string attribute on object shape with the name `mtoa_constant_<attrName>` 
 - Enter attribute token `< attr:<attrName> >` in Image Name field of file node with **full absolute path** to texture.  
@@ -1438,7 +1438,7 @@ You can create and set Arnold custom attributes on object shapes with [Attribute
 #### Object and material AOVs
 You can create a special path with selection mask of objects or shaders for compositing software.
 
-[![](https://3.bp.blogspot.com/-VEowRHSseXY/UwH9OIKi3mI/AAAAAAAAEag/kIHH-SeIzys/s1600/aiIDs.gif)](https://3.bp.blogspot.com/-VEowRHSseXY/UwH9OIKi3mI/AAAAAAAAEag/kIHH-SeIzys/s1600/aiIDs.gif)
+[![](https://live.staticflickr.com/65535/49566433088_febe1dccb3_o.gif)](https://live.staticflickr.com/65535/49566433088_febe1dccb3_o.gif)
 
 ##### Material AOV
 To create AOV for any shader we use [**aiWriteColor**](https://support.solidangle.com/display/AFMUG/Ai+Write+Color+-+Creating+Separate+Render+AOVs) node.
@@ -1452,14 +1452,14 @@ To create AOV for any object:
 Create AOVs automatically with [Render Manager](03-tools#render-manager)
 
 #### Kick ass with command line
-[![](https://lh3.googleusercontent.com/-OYM00yKceo0/V0f8lHqUiVI/AAAAAAAAFpQ/KE1QbqjycN4LyrhaltBUrQR_wAAbaCg1gCCo/s964/kickAss_01.jpg)](https://lh3.googleusercontent.com/-OYM00yKceo0/V0f8lHqUiVI/AAAAAAAAFpQ/KE1QbqjycN4LyrhaltBUrQR_wAAbaCg1gCCo/s964/kickAss_01.jpg)
+[![](https://live.staticflickr.com/65535/49566436028_82bd434571_o.jpg)](https://live.staticflickr.com/65535/49566436028_82bd434571_o.jpg)
 
 Go with explorer to: `C:\solidangle\mtoadeploy\2015`.  
 Replace in address bar `C:\Windows\System32\cmd.exe` with `cmd` (it will run cmd window with proper path).  
 Enter `kick.exe -i <path to *.ass file> -l C:\solidangle\mtoadeploy\2015\shaders` and run.
 
 #### Material creation techniques
-![](http://3.bp.blogspot.com/-wSb0sOWDswg/UCu-aBdDbjI/AAAAAAAADUE/gQ_2IKwDzo4/s1600/256_Shaders_banner.jpg)
+![](https://live.staticflickr.com/65535/49563101152_0f7dea98a6_o.jpg)
 
 In this section, we will explore how to make surfaces looks like particular materials — wood, metal, skin etc with Arnold aiStandard shader. 
 
@@ -1467,7 +1467,7 @@ Lighting > Shading
 
 ## Cinematography
 #### Types of shots
-[![](https://lh3.googleusercontent.com/-MYWLtXhEiuI/V1GQkAPmHxI/AAAAAAAAFrU/-Y3ivPYGBmQE23crRiRaS5g13gvBJ2wGgCCo/s2048/cine_shotTypes_03.jpg)](https://lh3.googleusercontent.com/-MYWLtXhEiuI/V1GQkAPmHxI/AAAAAAAAFrU/-Y3ivPYGBmQE23crRiRaS5g13gvBJ2wGgCCo/s2048/cine_shotTypes_03.jpg)
+[![](https://live.staticflickr.com/65535/49562372008_3bf649bc7b_o.jpg)](https://live.staticflickr.com/65535/49562372008_3bf649bc7b_o.jpg)
 
 List of shots by field size:
 - Extreme close-up
