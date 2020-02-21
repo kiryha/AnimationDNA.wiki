@@ -1491,6 +1491,3 @@ List of shots by placement:
 * Rule of thirds
 * Empty space
 * Do not cut joints
-
-# Abstract thinking
-Abstract > Specific
