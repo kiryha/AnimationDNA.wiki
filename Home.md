@@ -21,7 +21,7 @@ The workflow:
 
 As an option, you can use some of Animation DNA tools exclusively, without linking to the whole pipeline system. For example, [Asset Manger](03-tools#asset-manager) and [Render Manager](03-tools#render-manager) has many functions, useful if you rendering with Arnold. In this case just put [Animation DNA](https://github.com/kiryha/AnimationDNA) scripts into Maya scripts folder and [run Maya with wrpapper](02-codex-dna#running-maya-and-nuke-with-wrappers)
 
-[![](https://lh3.googleusercontent.com/-jJLLHiCQHUU/V1qRRNaIGfI/AAAAAAAAFuo/qkTM6wNq_YIseyv7tEaQ7ZxyGirPEIacACCo/s700/DNA_mov_shotProd_04.gif)](https://vimeo.com/170141744)
+[![](https://live.staticflickr.com/65535/49585253462_85013531c9_o.gif)](https://vimeo.com/170141744)
 
 ## Animation DNA documentation
 [This wiki](https://github.com/kiryha/AnimationDNA/wiki) is Animation DNA documentation. It consists from three main parts:
