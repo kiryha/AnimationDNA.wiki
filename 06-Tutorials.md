@@ -467,6 +467,7 @@ dataShotDic['characters'].append( <assetName> )
 ##### Replace number with padding
 ```python
 print '{1:03d} {0:03d}'.format(1,2) # result: 002 001
+print '{0:.2f}'.format(0.12345678)  # result: 0.12
 ```
 
 ##### Divide string 
